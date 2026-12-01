@@ -99,11 +99,13 @@ def render_article_page(art, body_html, related):
         "dateModified": mod_iso,
         "author": {
             "@type": "Person",
+            "@id": f"{DOMAIN}/om-os/#klaus-kryger",
             "name": "Klaus Kryger",
-            "url": f"{DOMAIN}/"
+            "url": f"{DOMAIN}/om-os/"
         },
         "publisher": {
             "@type": "Organization",
+            "@id": f"{DOMAIN}/#organization",
             "name": "VinVerdenenRundt",
             "logo": {
                 "@type": "ImageObject",
@@ -597,7 +599,7 @@ def render_article_page(art, body_html, related):
 
     <footer>
         <p>© 2026 VinVerdenenRundt.dk • Skrevet med passion for vinens verden</p>
-        <p style="margin-top:8px;"><a href="/">← Gå til forsiden</a></p>
+        <p style="margin-top:8px;"><a href="/om-os/">Om VinVerdenenRundt</a> · <a href="/">← Gå til forsiden</a></p>
     </footer>
 </body>
 </html>"""
@@ -609,6 +611,12 @@ sitemap_urls = [
         "lastmod": BUILD_TIME[:10],
         "changefreq": "daily",
         "priority": "1.0"
+    },
+    {
+        "loc": f"{DOMAIN}/om-os/",
+        "lastmod": BUILD_TIME[:10],
+        "changefreq": "monthly",
+        "priority": "0.6"
     }
 ]
 

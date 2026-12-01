@@ -67,7 +67,7 @@ html_template = f"""<!DOCTYPE html>
       "url": "https://vinverdenenrundt.dk/",
       "description": "Dansk vinmagasin om vin, terroir og gastronomi",
       "inLanguage": "da-DK",
-      "publisher": {{"@type": "Person", "name": "Klaus Kryger"}}
+      "publisher": {{"@id": "https://vinverdenenrundt.dk/#organization"}}
     }}
     </script>
     <!-- Cache control & PWA -->
