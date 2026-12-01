@@ -1,0 +1,577 @@
+{
+  "source": "Google Search Console export",
+  "captured_at": "2026-12-01",
+  "sitemap": "https://vinverdenenrundt.dk/sitemap.xml",
+  "crawled_url_count": 120,
+  "latest_crawl": "2026-11-21",
+  "oldest_crawl": "2026-07-22",
+  "affected_pages_by_date": {
+    "2026-09-04": 125,
+    "2026-09-05": 115,
+    "2026-09-06": 115,
+    "2026-09-07": 115,
+    "2026-09-08": 115,
+    "2026-09-09": 115,
+    "2026-09-10": 115,
+    "2026-09-11": 115,
+    "2026-09-12": 115,
+    "2026-09-13": 115,
+    "2026-09-14": 115,
+    "2026-09-15": 117,
+    "2026-09-16": 117,
+    "2026-09-17": 117,
+    "2026-09-18": 117,
+    "2026-09-19": 118,
+    "2026-09-20": 118,
+    "2026-09-21": 118,
+    "2026-09-22": 123,
+    "2026-09-23": 123,
+    "2026-09-24": 123,
+    "2026-09-25": 123,
+    "2026-09-26": 123,
+    "2026-09-27": 123,
+    "2026-09-28": 123,
+    "2026-09-29": 123,
+    "2026-09-30": 123,
+    "2026-10-01": 123,
+    "2026-10-02": 123,
+    "2026-10-03": 123,
+    "2026-10-04": 123,
+    "2026-10-05": 123,
+    "2026-10-06": 123,
+    "2026-10-07": 123,
+    "2026-10-08": 123,
+    "2026-10-09": 123,
+    "2026-10-10": 123,
+    "2026-10-11": 123,
+    "2026-10-12": 123,
+    "2026-10-13": 123,
+    "2026-10-14": 123,
+    "2026-10-15": 123,
+    "2026-10-16": 123,
+    "2026-10-17": 123,
+    "2026-10-18": 123,
+    "2026-10-19": 123,
+    "2026-10-20": 126,
+    "2026-10-21": 126,
+    "2026-10-22": 126,
+    "2026-10-23": 126,
+    "2026-10-24": 128,
+    "2026-10-25": 128,
+    "2026-10-26": 128,
+    "2026-10-27": 128,
+    "2026-10-28": 128,
+    "2026-10-29": 128,
+    "2026-10-30": 128,
+    "2026-10-31": 128,
+    "2026-11-01": 128,
+    "2026-11-02": 128,
+    "2026-11-03": 128,
+    "2026-11-04": 128,
+    "2026-11-05": 128,
+    "2026-11-06": 128,
+    "2026-11-07": 127,
+    "2026-11-08": 127,
+    "2026-11-09": 127,
+    "2026-11-10": 127,
+    "2026-11-11": 127,
+    "2026-11-12": 127,
+    "2026-11-13": 127,
+    "2026-11-14": 127,
+    "2026-11-15": 127,
+    "2026-11-16": 127,
+    "2026-11-17": 122,
+    "2026-11-18": 122,
+    "2026-11-19": 122,
+    "2026-11-20": 122,
+    "2026-11-21": 122,
+    "2026-11-22": 122,
+    "2026-11-23": 122,
+    "2026-11-24": 120,
+    "2026-11-25": 120,
+    "2026-11-26": 120,
+    "2026-11-27": 120
+  },
+  "crawled_urls": [
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/glassets-betydning-for-hvordan-din-vin-smager/",
+      "Seneste crawl": "2026-11-21"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/kontakt-os/",
+      "Seneste crawl": "2026-11-21"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/",
+      "Seneste crawl": "2026-11-20"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/en-smagsrejse-til-libanon-restaurant-sawiana/",
+      "Seneste crawl": "2026-11-20"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/forretningsplan-for-enmandsfirmaet-some-strategy-assist/",
+      "Seneste crawl": "2026-11-20"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/historisk-gennemgang-af-bandol-og-omraderne/",
+      "Seneste crawl": "2026-11-20"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/argangene-i-champagne/",
+      "Seneste crawl": "2026-11-19"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vin-fra-chablis-bourgogne-i-nord/",
+      "Seneste crawl": "2026-11-19"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/hvem-er-den-danske-vinmager-emil-skytte/",
+      "Seneste crawl": "2026-11-19"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vin-import-til-danmark-en-guide/",
+      "Seneste crawl": "2026-11-19"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/opdag-cote-rotie-en-rejse-gennem-elegance-og-kraft-i-rhones-vin-landskab/",
+      "Seneste crawl": "2026-11-09"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/brunello-di-montalcino-2020/",
+      "Seneste crawl": "2026-11-09"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/hvad-skal-jeg-kobe-i-chianti/",
+      "Seneste crawl": "2026-11-07"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/cabernet-sauvignon/",
+      "Seneste crawl": "2026-11-06"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/cote-du-rhone-villages-nyons-oliven-and-vin/",
+      "Seneste crawl": "2026-11-06"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vin-fra-saint-joseph-dyk-ned-i-syrah-druens-magi-og-opdag-top-bedoemte-aargange-fra-2000-til-i-dag/",
+      "Seneste crawl": "2026-11-06"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vin-jaune/",
+      "Seneste crawl": "2026-11-04"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/20-fun-wine-quotes-for-you/",
+      "Seneste crawl": "2026-11-03"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vin-fra-bordeaux/",
+      "Seneste crawl": "2026-10-31"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/champagne-en-gennemgang-af-de-vigtigste-byer/",
+      "Seneste crawl": "2026-10-30"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/den-fascinerende-historie-om-gaja-vin-huset/",
+      "Seneste crawl": "2026-10-27"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/rioja-status-i-2025-hvordan-star-det-til/",
+      "Seneste crawl": "2026-10-27"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/category/viden-om-vin/",
+      "Seneste crawl": "2026-10-26"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/hvid-januar-proev-alkoholfri-vin-og-nyd-vinens-fordele-uden-alkoholens-ulemper/",
+      "Seneste crawl": "2026-10-26"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/moselvinens-terroir-fra-skifer-til-smag/",
+      "Seneste crawl": "2026-10-26"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/roedvinens-mangfoldighed-en-rejse-fra-let-til-kraftig-vin/",
+      "Seneste crawl": "2026-10-25"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/i-dag-er-det-international-chianti-dag/",
+      "Seneste crawl": "2026-10-24"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/international-cabernet-sauvignon-day-today/",
+      "Seneste crawl": "2026-10-24"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/sillery-i-champagne-hvor-elegance-moeder-tradition/",
+      "Seneste crawl": "2026-10-24"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/kalenderen-siger-simreretter-og-rodvin/",
+      "Seneste crawl": "2026-10-24"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/condrieu-vin-historie-jordbundsforhold-og-top-5-dygtige-producenter-at-udforske/",
+      "Seneste crawl": "2026-10-23"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/de-nyeste-releases-fra-chianti/",
+      "Seneste crawl": "2026-10-23"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/om-os/",
+      "Seneste crawl": "2026-10-23"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vin-blog/",
+      "Seneste crawl": "2026-10-23"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/terroir-og-klima-mosel-vs-rhengau/",
+      "Seneste crawl": "2026-10-23"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/kult-cabernet-fra-napa-valley-californien/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vin-oplevelser-i-veneto-amarone-ripasso-og-mere/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/beaujolais-nouveau-vin-fra-landdistrikter-til-koebenhavns-trendy-cafeer/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/i-mosel-er-riesling-kongen/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/skjulte-vinskatte/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/sydafrika-et-overset-vinland/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/crozes-hermitage-vin-historie-forbindelser-til-saint-joseph-og-top-5-vinmagere-i-rhone-dalen/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/pinot-noir-kloner-kan-man-smage-forskel-5/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vin-til-din-risalamande-klassiske-og-alternative-valg/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/skal-du-have-lam-til-paske/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vin-oplevelser-paa-budget-opdag-skjulte-skatte-fra-verden-over/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/louvois-champagne-historien-kendte-producenter-og-top-10-grower-champagner/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/2025/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/chouilly-cramant-grand-cru-med-charmerende-kaelenavn/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/turen-gaar-til-oregon-vin-med-franske-paralleller/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/nebbiolo-vs-barbera-to-stjerner-i-piemonte/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/domaine-de-la-romanee-conti-2022-released/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/fra-vin-handel-til-glasset-en-vinspirende-rejse/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/maden-og-vinen-fra-bourgogne/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/italiensk-vin-og-mad-bedste-parringer/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/hvordan-bliver-vin-til-en-dybdegaaende-rejse-i-vinfremstilling/",
+      "Seneste crawl": "2026-10-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/en-aften-med-vine-fra-piemonte/",
+      "Seneste crawl": "2026-10-21"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/libanon/",
+      "Seneste crawl": "2026-10-21"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vinproduktion-og-innovation/",
+      "Seneste crawl": "2026-10-21"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/syrah-shiraz-efterarets-druefolder/",
+      "Seneste crawl": "2026-10-21"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vejen-til-b-redygtig-vinfremstilling/",
+      "Seneste crawl": "2026-10-21"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/jura-vin-region-i-ostlige-frankrig/",
+      "Seneste crawl": "2026-10-21"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/guide-til-brug-af-fade-i-vinproduktion/",
+      "Seneste crawl": "2026-10-20"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/montgueux-en-skjult-skat-i-champagne-verdenen/",
+      "Seneste crawl": "2026-10-20"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/champagne-og-bamser/",
+      "Seneste crawl": "2026-10-20"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/international-meunier-dag/",
+      "Seneste crawl": "2026-10-20"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/hvad-betyder-tanniner-i-vin/",
+      "Seneste crawl": "2026-10-19"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/historine-om-vin-fra-alsace/",
+      "Seneste crawl": "2026-10-18"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/forskellen-mellem-rodvin-og-hvidvin/",
+      "Seneste crawl": "2026-10-11"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/dle-sode-vine-fra-mosel-spatlese-and-auslese/",
+      "Seneste crawl": "2026-10-09"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/beaujolais-nouveau-dag/",
+      "Seneste crawl": "2026-10-09"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/value-for-money-vin/",
+      "Seneste crawl": "2026-10-09"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/importer-vin-til-danmark/",
+      "Seneste crawl": "2026-10-09"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vin-til-julens-fester/",
+      "Seneste crawl": "2026-10-07"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/international-champagne-dag/",
+      "Seneste crawl": "2026-10-07"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/40-ar-med-cloydy-bay/",
+      "Seneste crawl": "2026-10-06"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/napa-cabernet-2022-hvilke-skal-jeg-drikke/",
+      "Seneste crawl": "2026-10-05"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/simreretter/",
+      "Seneste crawl": "2026-10-05"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/mittelmosel/",
+      "Seneste crawl": "2026-10-01"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/international-riesling-dag-en-hyldest-til-den-elegante-drue/",
+      "Seneste crawl": "2026-09-30"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/udforsk-vin-fra-det-sydlige-rhone-en-rejse-gennem-solskin-og-smag-🌞🍇/",
+      "Seneste crawl": "2026-09-30"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/nebbiolo-druen-vin-historie-oprindelse-og-romerske-roedder/",
+      "Seneste crawl": "2026-09-30"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vin-fra-rasteau-2/",
+      "Seneste crawl": "2026-09-29"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/gaja/",
+      "Seneste crawl": "2026-09-28"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/paaske/",
+      "Seneste crawl": "2026-09-28"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/en-rejse-gennem-vinens-fadlagring-fra-barrique-til-store-fade/",
+      "Seneste crawl": "2026-09-28"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/forventninger-til-aarets-hoest-i-champagne/",
+      "Seneste crawl": "2026-09-27"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vin-tilpasset-din-menu/",
+      "Seneste crawl": "2026-09-27"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vinene-fra-laudun/",
+      "Seneste crawl": "2026-09-25"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/rheingau-centrum-for-tysk-vinproduktion/",
+      "Seneste crawl": "2026-09-24"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/fremstilling/",
+      "Seneste crawl": "2026-09-20"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/druer/",
+      "Seneste crawl": "2026-09-19"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/kvinder-i-vin-produktion/",
+      "Seneste crawl": "2026-09-19"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/danske-vinblogger/",
+      "Seneste crawl": "2026-09-18"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vinene-fra-priorat/",
+      "Seneste crawl": "2026-09-18"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/ideer-til-valg-af-vin-til-nytaars-menuen/",
+      "Seneste crawl": "2026-09-17"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/fredag-international-pino-griglio-dag-l-r-druen/",
+      "Seneste crawl": "2026-09-12"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/oliven/",
+      "Seneste crawl": "2026-09-11"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vin-fra-bordeauxs-hoejre-bred-en-skatkiste-af-vinoplevelser/",
+      "Seneste crawl": "2026-09-11"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/libanesiske-vinperler-historien-druerne-og-vinhusene/",
+      "Seneste crawl": "2026-09-11"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/super-toscanere-en-smagfuld-vin-rejse-til-toscana/",
+      "Seneste crawl": "2026-09-06"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/oplev-asmannshausen-en-tidsloes-vin-oplevelse-i-rheingaus-hjerte/",
+      "Seneste crawl": "2026-08-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/mad-og-vin-naar-smagssanserne-synger-i-harmoni/",
+      "Seneste crawl": "2026-08-21"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/nyeste/",
+      "Seneste crawl": "2026-08-21"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/vin-fra-bourgogne/",
+      "Seneste crawl": "2026-08-12"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/chardonnay/",
+      "Seneste crawl": "2026-07-29"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/aybeaumont-sur-vesle-en-perle-i-champagne/",
+      "Seneste crawl": "2026-07-29"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/det-franske-grand-cru-system-forklaret/",
+      "Seneste crawl": "2026-07-28"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/international-cabernet-day/",
+      "Seneste crawl": "2026-07-28"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/velkommen-til-barolo-by-hvor-vin-og-gastronomi-moedes/",
+      "Seneste crawl": "2026-07-27"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/historien-om-rioja-vine-fra-1980-til-nu/",
+      "Seneste crawl": "2026-07-26"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/oregon/",
+      "Seneste crawl": "2026-07-25"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/skraanende-elegance-opdag-historien-og-unik-viognier-vin-fra-chateau-grillet-rhone-dalens-skat/",
+      "Seneste crawl": "2026-07-25"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/julens-vin/",
+      "Seneste crawl": "2026-07-24"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/chilensk-vin-fra-billig-bulk-til-fine-vine/",
+      "Seneste crawl": "2026-07-23"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/nordrhone/",
+      "Seneste crawl": "2026-07-23"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/opdag-cornas-vin-magi-i-rhonedalens-perle-med-top-5-vingaarde/",
+      "Seneste crawl": "2026-07-23"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/jul/",
+      "Seneste crawl": "2026-07-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/klima-ndringer-giver-plads-til-nye-druer-i-tyskland/",
+      "Seneste crawl": "2026-07-22"
+    },
+    {
+      "Webadresse": "https://vinverdenenrundt.dk/tag/vin-er-godt/",
+      "Seneste crawl": "2026-07-22"
+    }
+  ]
+}
