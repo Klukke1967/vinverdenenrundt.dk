@@ -47,3 +47,5 @@ Hvis du gerne vil prøve noget andet end portvin eller kirsebærvin, er der ogs�
 Valget af vin til risalamanden er et personligt valg. Der er ingen rigtig eller forkert måde at gøre det på. Det vigtigste er, at du vælger en vin, som du nyder.
 
 **Hvad er dit yndlingsvalg af vin til risalamanden?**
+
+Læs også vores aktuelle og dybdegående guide til juleaftens dessert: [Risalamandens sande venner: Hvorfor Tawny Port, Recioto og Banyuls redder juleaftens finale](/risalamandens-sande-venner-hvorfor-tawny-port-recioto-og-banyuls-redder-juleaftens-finale/).
