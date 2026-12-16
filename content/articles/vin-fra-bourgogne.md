@@ -68,7 +68,7 @@ At investere i Bourgogne-vine kan være en klog beslutning på grund af distrikt
 
 ### Potentielle ulemper at overveje
 
-Selvom Bourgogne-vine er anerkendt for deres kvalitet og potentiale for ældning, kan der være nogle ulemper ved investering. Den relativt lille produktion og høje efterspørgsel kan resultere i høje priser og mangel på tilgængelighed. Derudover kan Bourgogne være et komplekst distrikt at navigere i med mange forskellige appellationer og producenter, hvilket kan gøre det udfordrende at finde de rigtige vine at investere i.
+Selvom Bourgogne-vine er anerkendt for deres kvalitet og potentiale for ældning, kan der være nogle ulemper ved investering. Den relativt lille produktion og høje efterspørgsel kan resultere i høje priser og mangel på tilgængelighed. Derudover kan Bourgogne være et komplekst distrikt at navigere i med mange forskellige appellationer og producenter, hvilket kan gøre det udfordrende at finde de rigtige vine at investere i. Læs også vores analyse af det aktuelle marked: [Det store Bourgogne-reset: Hvor finder man ægte Pinot Noir-magi, når Grand Cru koster en månedsløn?](/det-store-bourgogne-reset-hvor-finder-man-aegte-pinot-noir-magi-naar-grand-cru-koster-en-maanedsloen/).
 
 ## Vin fra Bourgogne
 
