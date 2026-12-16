@@ -909,7 +909,40 @@ html_template = f"""<!DOCTYPE html>
                 grid-template-columns: 1fr;
                 gap: 32px;
             }}
+            .nav-container {{
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+                padding: 14px 16px;
+            }}
             .nav-links {{
+                display: flex;
+                overflow-x: auto;
+                width: 100%;
+                padding: 4px 0 8px 0;
+                gap: 8px;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+            }}
+            .nav-links::-webkit-scrollbar {{
+                display: none;
+            }}
+            .nav-links a {{
+                white-space: nowrap;
+                font-size: 0.84rem;
+                padding: 6px 14px;
+                border-radius: 20px;
+                background: rgba(255, 255, 255, 0.08);
+                color: #ffffff;
+                border: 1px solid rgba(255, 255, 255, 0.15);
+            }}
+            .nav-links a.active {{
+                background: var(--gold);
+                color: var(--wine-dark) !important;
+                border-color: var(--gold);
+                font-weight: 700;
+            }}
+            .nav-links a.active::after {{
                 display: none;
             }}
         }}
@@ -932,11 +965,11 @@ html_template = f"""<!DOCTYPE html>
                 <div class="brand-subtitle">Terroir • Tradition • Smag</div>
             </a>
             <ul class="nav-links">
-                <li><a href="#" class="nav-link-item active" data-pillar="all" onclick="selectPillar('all'); return false;">Forside</a></li>
-                <li><a href="#" class="nav-link-item" data-pillar="regioner" onclick="selectPillar('regioner'); return false;">Regioner & Terroir</a></li>
-                <li><a href="#" class="nav-link-item" data-pillar="druer" onclick="selectPillar('druer'); return false;">Druer & Typer</a></li>
-                <li><a href="#" class="nav-link-item" data-pillar="mad-vin" onclick="selectPillar('mad-vin'); return false;">Mad & Vin</a></li>
-                <li><a href="#" class="nav-link-item" data-pillar="viden" onclick="selectPillar('viden'); return false;">Viden & Guider</a></li>
+                <li><a href="#forside" class="nav-link-item active" data-pillar="all" onclick="selectPillar('all', true); return false;">Forside</a></li>
+                <li><a href="#regioner" class="nav-link-item" data-pillar="regioner" onclick="selectPillar('regioner', true); return false;">Regioner & Terroir</a></li>
+                <li><a href="#druer" class="nav-link-item" data-pillar="druer" onclick="selectPillar('druer', true); return false;">Druer & Typer</a></li>
+                <li><a href="#mad-vin" class="nav-link-item" data-pillar="mad-vin" onclick="selectPillar('mad-vin', true); return false;">Mad & Vin</a></li>
+                <li><a href="#viden" class="nav-link-item" data-pillar="viden" onclick="selectPillar('viden', true); return false;">Viden & Guider</a></li>
             </ul>
         </div>
     </header>
@@ -1168,31 +1201,51 @@ html_template = f"""<!DOCTYPE html>
 
             if (currentFilterObj.type === 'pillar') {{
                 if (currentFilterObj.val === 'regioner') {{
-                    return ['italien', 'piemonte', 'barolo', 'barbaresco', 'chianti', 'toscana', 'veneto', 'amarone', 'frankrig', 'bourgogne', 'champagne', 'bordeaux', 'rhone', 'rhône', 'jura', 'beaujolais', 'spanien', 'rioja', 'ribera', 'tyskland', 'mosel', 'napa'].some(k => text.includes(k));
+                    return ['italien', 'piemonte', 'barolo', 'barbaresco', 'chianti', 'toscana', 'veneto', 'amarone', 'frankrig', 'bourgogne', 'champagne', 'bordeaux', 'rhone', 'rhône', 'jura', 'beaujolais', 'spanien', 'rioja', 'ribera', 'tyskland', 'mosel', 'napa', 'oregon', 'australien', 'mclaren vale', 'chablis'].some(k => text.includes(k));
                 }}
                 if (currentFilterObj.val === 'druer') {{
-                    return ['pinot noir', 'nebbiolo', 'chardonnay', 'riesling', 'cabernet', 'syrah', 'shiraz', 'meunier', 'merlot', 'sangiovese', 'sauvignon'].some(k => text.includes(k));
+                    return ['pinot noir', 'nebbiolo', 'chardonnay', 'riesling', 'cabernet', 'syrah', 'shiraz', 'meunier', 'merlot', 'sangiovese', 'sauvignon', 'tempranillo', 'grenache', 'corvina', 'barbera'].some(k => text.includes(k));
                 }}
                 if (currentFilterObj.val === 'mad-vin') {{
-                    return cat.includes('mad') || ['mad', 'parring', 'menu', 'lam', 'jul', 'nytår', 'gastronomi', 'fisk'].some(k => title.includes(k) || text.includes(k));
+                    if (cat.includes('mad')) return true;
+                    const madWords = ['mad', 'parring', 'parringer', 'menu', 'lam', 'jul', 'julemad', 'nytår', 'gastronomi', 'fisk', 'torsk', 'dessert', 'ost', 'sauce', 'retter'];
+                    return madWords.some(k => title.includes(k) || tags.some(t => t.includes(k)));
                 }}
                 if (currentFilterObj.val === 'viden') {{
-                    return ['købe', 'guide', 'tannin', 'fad', 'fade', 'årgang', 'lagring', 'historie', 'biodynamisk', 'innovation', 'produktion', 'klima', 'viden', 'hvad betyder'].some(k => text.includes(k));
+                    if (cat.includes('viden') || cat.includes('guide')) return true;
+                    const videnWords = ['guide', 'tannin', 'fad', 'fade', 'fadlagring', 'årgang', 'årgangene', 'lagring', 'opbevaring', 'dekantering', 'glas', 'temperatur', 'købe', 'hvad skal jeg købe', 'klassifikation', 'grand cru system', 'bæredygtig', 'innovation', 'produktion', 'klima', 'hvad betyder', 'etiket', 'kork', 'propper', 'sulfitter', 'svovl', 'biodynamisk', 'naturvin', 'maceration'];
+                    const meaningfulTags = tags.filter(t => !['vin historier', 'vin passion', 'vin er godt', 'vin'].includes(t));
+                    return videnWords.some(k => title.includes(k) || meaningfulTags.some(t => t.includes(k)));
                 }}
             }}
 
             if (currentFilterObj.type === 'sub') {{
-                return text.includes(currentFilterObj.val.toLowerCase());
+                const val = currentFilterObj.val.toLowerCase();
+                if (val === 'købe') return title.includes('køb') || title.includes('guide') || text.includes('hvad skal');
+                if (val === 'fad') return text.includes('fad') || text.includes('tannin');
+                if (val === 'årgang') return text.includes('årgang') || text.includes('klima');
+                if (val === 'produktion') return text.includes('produktion') || text.includes('innovation') || text.includes('bæredygtig');
+                return text.includes(val);
             }}
 
             return true;
         }}
 
-        function selectPillar(pillarKey) {{
+        function selectPillar(pillarKey, shouldScroll = false) {{
             currentPillar = pillarKey;
             const p = PILLARS[pillarKey] || PILLARS['all'];
             currentFilterObj = p.filters[0];
             visibleCount = PAGE_SIZE;
+
+            // Opdater URL hash uden at genindlæse
+            const newHash = pillarKey === 'all' ? '' : '#' + pillarKey;
+            if (window.location.hash !== newHash) {{
+                if (history.replaceState) {{
+                    history.replaceState(null, null, newHash || window.location.pathname);
+                }} else {{
+                    window.location.hash = newHash;
+                }}
+            }}
 
             // Update top nav links
             document.querySelectorAll('.nav-link-item').forEach(link => {{
@@ -1203,6 +1256,12 @@ html_template = f"""<!DOCTYPE html>
                 }}
             }});
 
+            // Vis hero-sektion på forsiden, skjul den ved specifikke pillars så brugeren straks ser kategorien
+            const heroEl = document.getElementById('heroArea');
+            if (heroEl) {{
+                heroEl.style.display = (pillarKey === 'all') ? 'block' : 'none';
+            }}
+
             // Update Header text
             document.getElementById('gridTitle').innerText = p.title;
             const sub = document.querySelector('.grid-subtitle');
@@ -1211,6 +1270,18 @@ html_template = f"""<!DOCTYPE html>
             // Render filter pills
             renderPillarFilters();
             renderArticles();
+
+            // Smooth scroll til artikler hvis brugeren klikkede eller skiftede kategori
+            if (shouldScroll) {{
+                if (pillarKey === 'all') {{
+                    window.scrollTo({{ top: 0, behavior: 'smooth' }});
+                }} else {{
+                    const target = document.querySelector('.search-section');
+                    if (target) {{
+                        target.scrollIntoView({{ behavior: 'smooth' }});
+                    }}
+                }}
+            }}
         }}
 
         function renderPillarFilters() {{
@@ -1414,6 +1485,19 @@ html_template = f"""<!DOCTYPE html>
         renderHero();
         renderPillarFilters();
         renderArticles();
+
+        // Hash routing for direkte links (f.eks. /#viden, /#mad-vin, /#regioner, /#druer)
+        function handleHashRouting() {{
+            const hash = window.location.hash.replace('#', '').toLowerCase();
+            if (hash && PILLARS[hash]) {{
+                selectPillar(hash, true);
+            }} else if (hash === 'forside' || hash === '') {{
+                selectPillar('all', false);
+            }}
+        }}
+
+        window.addEventListener('hashchange', handleHashRouting);
+        handleHashRouting();
 
         // Standard Auto-update & Cache-busting package
         let currentBuildVersion = null;
