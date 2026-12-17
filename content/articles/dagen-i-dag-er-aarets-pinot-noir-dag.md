@@ -14,7 +14,7 @@ excerpt: "I dag er det den årlige Pinot noir dag Pinot Noir-druen har en fascin
 
 Pinot Noir-druen har en fascinerende historie. Den menes at have rødder i Bourgogne-regionen i Frankrig, hvor den har været dyrket i århundreder. Druen er kendt for sin sarte og komplekse smag, men den er også berygtet for at være en udfordrende drue at dyrke på grund af dens følsomhed over for klimatiske forhold og jordtyper.
 
-![](/images/green-red-vineyard-rows-sunset-moldova-glowing-orange-sun-1024x768.jpg)
+![Green red vineyard rows sunset moldova glowing orange sun – Dagen i dag er årets pinot noir dag](/images/green-red-vineyard-rows-sunset-moldova-glowing-orange-sun-1024x768.jpg)
 
 Vinmark
 

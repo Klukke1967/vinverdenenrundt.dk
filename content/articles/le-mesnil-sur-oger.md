@@ -12,7 +12,7 @@ excerpt: "Le Mesnil-sur-Oger. Velkommen tilbage til endnu en spændende rejse ge
 
 # Le Mesnil-sur-Oger.
 
-![](/images/Le-Mesnil-sur-Oger-jpg.webp)
+![Le mesnil sur oger – Le Mesnil-sur-Oger](/images/Le-Mesnil-sur-Oger-jpg.webp)
 
 Velkommen tilbage til endnu en spændende rejse gennem [Champagnens](https://vinverdenenrundt.dk/champagne-en-gennemgang-af-de-vigtigste-byer/ "CHAMPAGNE, EN GENNEMGANG AF DE VIGTIGSTE BYER.") fortryllende verden.
 

@@ -12,7 +12,7 @@ excerpt: "Det franske Grand Cru system, forklaret. Grand Cru-reglerne i Champagn
 
 ###### Det franske Grand Cru system, forklaret.
 
-Grand Cru-reglerne i Champagne omhandler de højeste kvalitetsvinmarker i Champagne-regionen i Frankrig. Her er et kort resume af disse regler:[![](/images/AOC_winemag.png)](https://vinverdenenrundt.dk/forventninger-til-aarets-hoest-i-champagne/)
+Grand Cru-reglerne i Champagne omhandler de højeste kvalitetsvinmarker i Champagne-regionen i Frankrig. Her er et kort resume af disse regler:[![Aoc winemag – det franske grand cru system, forklaret.](/images/AOC_winemag.png)](https://vinverdenenrundt.dk/forventninger-til-aarets-hoest-i-champagne/)
 
 1. **AOC-systemet:** Champagne er underlagt det franske AOC (Appellation d’Origine Contrôlée)-system, der regulerer, hvilke områder der kan producere vin med Champagne-navnet.
 2. **Klassifikation:** Champagne-vingårde klassificeres som enten “Grand Cru,” “Premier Cru” eller “Autre Cru,” baseret på vingårdens kvalitet og historie.

@@ -14,7 +14,7 @@ excerpt: "Mailly Champagne – Historien bag et strålende glas bobler Mailly Ch
 
 Mailly Champagne er en lille by, beliggende i den nordlige del af Champagne-regionen i Frankrig. Dette område er berømt for sin produktion af nogle af verdens mest udsøgte mousserende vine, og Mailly Champagne har en unik historie og betydning inden for denne ædle verden af bobler.
 
-![](/images/Mailly82-jpg.webp)
+![Mailly82 – Mailly Champagne – Historien bag et strålende glas bobler](/images/Mailly82-jpg.webp)
 
 #### **Historie**
 

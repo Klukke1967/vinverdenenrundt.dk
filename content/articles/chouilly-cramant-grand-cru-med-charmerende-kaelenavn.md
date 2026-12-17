@@ -14,7 +14,7 @@ excerpt: "Chouilly-Cramant: Grand Cru byen med det Charmerende Kælenavn Chouill
 
 Chouilly-Cramant er en bemærkelsesværdig landsby i Champagne-regionen i Frankrig, kendt for sine eksklusive vine og sit charmerende kælenavn, “Blanc des Blancs.” Dette navn henviser til det faktum, at denne landsby primært producerer champagne udelukkende fra hvide druer, nærmere bestemt Chardonnay-druen. Dette gør Chouilly-Cramant til en unik og eftertragtet del af Champagne-regionen.
 
-![](/images/champ-1024x884.webp)
+![Champ – Chouilly-Cramant: Grand Cru med Charmerende Kælenavn](/images/champ-1024x884.webp)
 
 #### **Historien Bag Chouilly-Cramant**
 

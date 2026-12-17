@@ -12,7 +12,7 @@ excerpt: "Vi er nået til Bouzy, beliggende i hjertet af Montagne de Reims. Bouz
 
 #### **Vi er nået til Bouzy, beliggende i hjertet af Montagne de Reims**.
 
-![](/images/Bouzy_Champagne_and_Bouzy_Rouge-jpg.webp)
+![Bouzy champagne and bouzy rouge – Montagne de Reims](/images/Bouzy_Champagne_and_Bouzy_Rouge-jpg.webp)
 
 Bouzy, beliggende i den smukke Montagne de Reims-region i Champagne, Frankrig, er en af de mest prestigefyldte vinbyer i hele verden. Her, i hjertet af Champagne, er historien om denne Grand Cru-by vævet sammen med tråde af tradition, dygtighed og en utrolig passion for vinproduktion.
 

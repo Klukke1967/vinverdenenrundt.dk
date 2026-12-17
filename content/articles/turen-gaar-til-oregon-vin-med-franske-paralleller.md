@@ -14,7 +14,7 @@ excerpt: "Velkommen til Oregon – Landet af mangfoldighed og havets indflydelse
 
 Oregon er et af USA’s mest spændende vinområder, kendt for sin rigdom af naturskønhed og forskellige terroirs. Dette storslåede sted er placeret i den nordvestlige del af [USA](https://vinverdenenrundt.dk/vores-foerste-rejse-ud-i-californiens-vin-eventyr/ "Vores første rejse ud i californiens vin eventyr."), og det har noget for enhver smag, når det kommer til vin.
 
-![](/images/image.png)
+![Image – Turen går til Oregon, vin med franske paralleller](/images/image.png)
 
 #### **Geografiske Forskelle i Oregon:**
 

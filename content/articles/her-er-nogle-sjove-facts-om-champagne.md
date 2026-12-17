@@ -12,7 +12,7 @@ excerpt: "Champagne: Et Festligt Mysterium af Smag og Bobler Kære champagneelsk
 
 #### **Champagne: Et Festligt Mysterium af Smag og Bobler**
 
-![](/images/green-red-vineyard-rows-sunset-moldova-glowing-orange-sun-1024x768.jpg)
+![Green red vineyard rows sunset moldova glowing orange sun – Champagne: Et Festligt Mysterium af Smag og Bobler](/images/green-red-vineyard-rows-sunset-moldova-glowing-orange-sun-1024x768.jpg)
 
 *Kære champagneelsker! Tag en dyb indånding og drage med https://vinverdenenrundt.dk/ på en munter rejse gennem de fortryllende områder og druer, der skaber den flydende glæde, vi kalder champagne!*
 

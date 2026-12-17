@@ -22,7 +22,7 @@ Det var dog først i det 19. århundrede, at Avize blev klassificeret som et Gra
 
 #### **De Bedste Druer fra Avize**
 
-![](/images/avize.png)
+![Avize – Avize: Skatten i Champagne-regionen](/images/avize.png)
 
 Chardonnay-druen er kongen i Avize. Denne hvide druesort trives i det kalkholdige jordbund og det kølige klima i området og giver champagnevine fra Avize deres karakteristiske mineralitet, elegance og finesse. Chardonnay-druen er den foretrukne druesort i Avize og bruges ofte i ren form eller som en del af en cuvée.
 

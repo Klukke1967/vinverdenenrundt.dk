@@ -14,7 +14,7 @@ excerpt: "Oger: Hvor Champagnen Synger af Glæde Velkommen til den lille by Oger
 
 Velkommen til den lille by Oger, som måske ikke har verdens mest udtalte danske oversættelse, men som helt sikkert har noget stort at byde på, når det kommer til champagne og grin!
 
-![](/images/village-oger.jpg)
+![Village oger – Oger: Hvor Champagnen Synger af Glæde](/images/village-oger.jpg)
 
 ##### **Betydningen Bag Navnet**
 

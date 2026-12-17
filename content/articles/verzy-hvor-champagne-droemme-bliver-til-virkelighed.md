@@ -12,7 +12,7 @@ excerpt: "Verzy – Hvor Champagne Drømme Bliver Til Virkelighed Hej champagnee
 
 ## **Verzy – Hvor Champagne Drømme Bliver Til Virkelighed**
 
-![](/images/verzy-1024x574.webp)
+![Verzy – Verzy – Hvor Champagne Drømme Bliver Til Virkelighed](/images/verzy-1024x574.webp)
 
 SONY DSC
 

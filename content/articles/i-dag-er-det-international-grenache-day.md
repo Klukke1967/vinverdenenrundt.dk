@@ -12,7 +12,7 @@ excerpt: "“Den Magiske Grenache-druens Eventyr: Fra Sand til Smag” Hej vin- 
 
 ## **“Den Magiske Grenache-druens Eventyr: Fra Sand til Smag”**
 
-![](/images/drue4-jpg.webp)
+![Drue4 – I dag er det International Grenache Day!](/images/drue4-jpg.webp)
 
 Hej vin- og druenørder! I dag tager vi på en smagsfuld rejse gennem historien og hemmelighederne bag en ægte [vinrockstjerne](https://vinverdenenrundt.dk/international-cabernet-day/ "International Cabernet Day") – Grenache-druen. Så lad os gå tilbage i tiden og finde ud af, hvorfor denne drue er så speciel og uundværlig.
 

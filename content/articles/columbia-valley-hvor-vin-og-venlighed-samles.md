@@ -14,7 +14,7 @@ excerpt: "Columbia Valley: Hvor Vin og Venlighed Samles Velkommen til Columbia V
 
 Velkommen til Columbia Valley, en region fyldt med naturskønhed og vin produktion i hjertet af [Washington State](https://vinverdenenrundt.dk/turen-gaar-til-oregon-vin-med-franske-paralleller/ "Turen går til Oregon, vin med franske paralleller"). Dette indlæg vil tage dig med på en hyggelig tur gennem dette vinområde, hvor venlighed og gode smagsoplevelser går hånd i hånd.
 
-![](/images/phelps-creek-1-columbia-gorge-ava-1024x683.webp)
+![Phelps creek 1 columbia gorge ava – Columbia Valley: Hvor Vin og Venlighed Samles](/images/phelps-creek-1-columbia-gorge-ava-1024x683.webp)
 
 #### **Geografi og Terroir:**
 

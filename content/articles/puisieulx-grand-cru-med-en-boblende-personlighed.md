@@ -26,7 +26,7 @@ Når vi nu er ved indbyggertalet, så er Puisieulx ikke ligefrem en storby.
 
 Med kun omkring 300 indbyggere er det en af de mest intime grand cru-byer i Champagne. Du kan næsten hilse på alle, mens du udforsker byens charme.
 
-![](/images/puisieulx-jpg.webp)
+![Puisieulx – Puisieulx: Grand Cru med en Boblende Personlighed](/images/puisieulx-jpg.webp)
 
 #### Puisieulx: Verdens Længste Champagnekælder?
 

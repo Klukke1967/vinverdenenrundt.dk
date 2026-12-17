@@ -14,7 +14,7 @@ excerpt: "Forventninger til 2023 høsten i Champagne Årets Høst i Champagne: E
 
 Årets Høst i Champagne: Et Dybere Kig på Udbytterne i 2022 og forventninger til 2023
 
-![](/images/pol.jpg)
+![Forventninger til årets høst i Champagne – VinVerdenenRundt](/images/pol.jpg)
 
 Copyright Klaus Kryger
 

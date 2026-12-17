@@ -16,7 +16,7 @@ Min kære venner, lad mig fortælle jer historien om [Californiens](https://vinv
 
 Historien begynder for længe siden, da de første spanske missionærer introducerede vindruer til Californien i det 18. århundrede. Disse druer blev brugt til religiøse ceremonier og som en kilde til vin til menigheden. Men det var først i midten af det 19. århundrede, at den kommercielle vinproduktion tog fart, da europæiske indvandrere begyndte at plante mere traditionelle druesorter som Zinfandel, Cabernet Sauvignon og Chardonnay.
 
-![](/images/grapes-1659118_1280-1024x820.jpg)
+![Grapes 1659118 1280 – Vores første rejse ud i californiens vin eventyr.](/images/grapes-1659118_1280-1024x820.jpg)
 
 Som tiden gik, begyndte forskellige områder i Californien at udvikle sig til vinproducerende regioner med deres egne karakteristika. Napa Valley, er området som blev kendt for sin fremragende Cabernet Sauvignon på grund af dets varierede jordtyper og klima.
 

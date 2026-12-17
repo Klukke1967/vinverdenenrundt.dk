@@ -10,7 +10,7 @@ featured_image: "/images/red-wine-splash-white-background-studio.jpg"
 excerpt: "Kære vinelskere, Når vi taler om fransk vin, er Bourgogne ofte stjernen på scenen med sine elegante og komplekse vine. Men der er en skjult skat i nærheden, en lillebror, der fortjener mere opmærksomhed end den normalt får. Lad os dykke ned i historien om Beaujolais – en region rig på karakter og autenticitet, og […]"
 ---
 
-![](/images/red-wine-splash-white-background-studio-150x150.jpg)
+![Red wine splash white background studio – Beaujolais: Den Oversete Lillebror Af Bourgogne20 fun wine quotes for you](/images/red-wine-splash-white-background-studio-150x150.jpg)
 
 Kære vinelskere,
 

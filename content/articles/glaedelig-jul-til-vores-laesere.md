@@ -12,4 +12,4 @@ excerpt: "Glædelig jul til alle vin entusiaster."
 
 # **Glædelig jul til alle vin entusiaster.**
 
-![](/images/42087dff-c652-49fd-a33b-1963c2229ebb-1024x683.png)
+![42087dff c652 49fd a33b 1963c2229ebb – Glædelig Jul til vores læsere](/images/42087dff-c652-49fd-a33b-1963c2229ebb-1024x683.png)

@@ -10,7 +10,7 @@ featured_image: "/images/IMG_2772.jpg"
 excerpt: "Epernay – Juvelen på Avenue de Champagne: Napoleons Fortælling om Vinbøndernes Kunst I denne beretning vil vi tage dig med tilbage i tiden, hvor Napoleon Bonaparte, den legendariske franske kejser, deler sin oplevelse af Epernay og dets ikoniske Avenue de Champagne, sammen med det utrolige arbejde udført af de mange talentfulde vinbønder, der omkranser denne […]"
 ---
 
-![](/images/IMG_2772-1024x683.jpg)
+![Epernay åhh epernay, du champagnens hovedstad. – VinVerdenenRundt](/images/IMG_2772-1024x683.jpg)
 
 #### Epernay – Juvelen på Avenue de Champagne: Napoleons Fortælling om Vinbøndernes Kunst
 

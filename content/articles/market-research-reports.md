@@ -10,7 +10,7 @@ featured_image: "/images/vertical-shot-person-holding-glass-wine-vineyard-sunlig
 excerpt: "Kære læsere, I hjertet af Bourgogne-regionen i Frankrig, hvor solens varme kærtegner vinmarkerne og århundreders historie ligger som et dyrebart tæppe, findes en fortælling om valget mellem to druesorter, der skulle forme vinverdenen for altid. Lad os rejse tilbage i tiden, til et stille kloster, hvor munkene spillede en afgørende rolle i udviklingen af Bourgognes […]"
 ---
 
-![](/images/vertical-shot-person-holding-glass-wine-vineyard-sunlight-150x150.jpg)
+![Vertical shot person holding glass wine vineyard sunlight – Den spæde start i Bourgogne](/images/vertical-shot-person-holding-glass-wine-vineyard-sunlight-150x150.jpg)
 
 Kære læsere,
 

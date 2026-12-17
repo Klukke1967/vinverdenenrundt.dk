@@ -12,7 +12,7 @@ excerpt: "Verzenay – Hvor Boblerne Bobler og Drueskoven Rasler! Hej vin- og ch
 
 ## **Verzenay – Hvor Boblerne Bobler og Drueskoven Rasler!**
 
-![](/images/verzenay-jpg.webp)
+![Verzenay – Verzenay – Hvor Boblerne Bobler og Drueskoven Rasler!](/images/verzenay-jpg.webp)
 
 Hej vin- og champagne-entusiaster, og velkommen til endnu en festlig rundtur i Champagne-regionen! I dag tager vi på en sjov og boblende rejse til Verzenay, en grand cru kommune, hvor druerne griner, og champagnehusene fejrer livet på deres helt egen måde.
 

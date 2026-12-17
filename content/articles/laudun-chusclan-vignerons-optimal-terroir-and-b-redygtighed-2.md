@@ -44,7 +44,7 @@ I Laudun og Chusclan dyrkes en række druesorter, hvor de blå druer dominerer. 
 
 Vine fra Laudun Chusclan kendetegnes ved deres uovertrufne friskhed og kompleksitet. Den perfekte blanding af druesorter skaber vine med dybde og karakter. Bæredygtighed og økologi spiller en central rolle i produktionen, hvilket afspejler sig i vinens rene smag og naturlige udtryk af områdets terroir. Vinkendetegnene fra Laudun Chusclan afspejler områdets unikke geografiske forhold og vinproducenternes dedikation til at skabe sublime vine, der kan nydes med god samvittighed.
 
-![](/images/laudun-chusclan-vignerons-optimal-terroir-and-b-redygtighed-aoh-jpg.webp)
+![Laudun chusclan vignerons optimal terroir and b redygtighed – vin fra Vignerons Laudun Chusclan Laudun og Chusclan Vignerons: En Fortælling om Bæredygtighed og KvalitetVignerons Laudun Chusclan](/images/laudun-chusclan-vignerons-optimal-terroir-and-b-redygtighed-aoh-jpg.webp)
 
 ## Bæredygtighed og Økologi i Vinproduktion
 

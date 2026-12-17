@@ -12,7 +12,7 @@ excerpt: "Vin fra Rasteau Rasteau er kendt for sin intense, mørke Grenache-base
 
 # Vin fra Rasteau
 
-![](/images/rasteau-1.jpeg)
+![Rasteau 1 – Vin fra Rasteau](/images/rasteau-1.jpeg)
 
 Rasteau er kendt for sin intense, mørke Grenache-baserede rødvin, der står i samme kategori som Châteauneuf-du-Pape. Når du besøger den charmerende landsby, vil du blive mødt af en malerisk kirke og betagende landskab, der udstråler områdets sjæl. Det er i smagen af den kraftfulde vin fra Rasteau, at du virkelig kan opleve regionens autencitet og dybe rødder i vinproduktionen. En flaske vin fra Rasteau er ikke bare en drikkelse, det er en fortælling om tradition og lidenskab for vinens kunst, som du kan nyde og sætte pris på.
 

@@ -12,7 +12,7 @@ excerpt: "Pinot noir fra Elgin, Elegant vin fra Sydafrika. Introduktion: Elgin-d
 
 #### Pinot noir fra Elgin, Elegant vin fra Sydafrika.
 
-![](/images/elgin.jpg)
+![Elgin – Pinot Noir, vin fra Elgin, Sydafrika: Opdag Elegant vin fra det Sydlige Afrika](/images/elgin.jpg)
 
 *Introduktion:* Elgin-dalen i Sydafrika har i de seneste år cementeret sin position som et spændende område for dyrkning af [Pinot Noir.](https://vinverdenenrundt.dk/dagen-i-dag-er-aarets-pinot-noir-dag/ "Dagen i dag er årets pinot noir dag") Denne druesort, kendt for sin finesse og nuancerede smag, trives i det unikke terroir i Elgin. I dette indlæg vil vi dykke ned i historien, udforske dygtige producenter og opleve, hvad der gør Pinot Noir-vine fra Elgin så specielle.
 

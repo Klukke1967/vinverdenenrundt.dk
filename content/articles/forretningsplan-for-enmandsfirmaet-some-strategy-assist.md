@@ -10,7 +10,7 @@ featured_image: "/images/close-up-wine-stain-detail.jpg"
 excerpt: "Ja, lad mig berette om den notoriske vinlus’ hærgen i Europas vinmarker. Dette er en historie om ødelæggelse og genopbygning, om lidelse og innovation. Vinlusen, kendt som “Phylloxera vastatrix”, har en uhyggelig evne til at angribe vinstokke og ødelægge hele vinmarker. Dens invasion i Europa i det 19. århundrede sendte rystelser gennem kontinentets vinindustri og […]"
 ---
 
-![](/images/close-up-wine-stain-detail-150x150.jpg)
+![Close up wine stain detail – Vinlusen og den hærgen i Europa](/images/close-up-wine-stain-detail-150x150.jpg)
 
 Ja, lad mig berette om den notoriske vinlus’ hærgen i Europas vinmarker. Dette er en historie om ødelæggelse og genopbygning, om lidelse og innovation. Vinlusen, kendt som “Phylloxera vastatrix”, har en uhyggelig evne til at angribe vinstokke og ødelægge hele vinmarker. Dens invasion i Europa i det 19. århundrede sendte rystelser gennem kontinentets vinindustri og førte til et særligt bemærkelsesværdigt kapitel i vinens historie: historien om Madeira og en modig dansker.
 

@@ -96,7 +96,7 @@ Vinen kendetegnes ved sin dybe rubinrøde farve og komplekse aromaer af kirsebæ
 
 Barolo Bussia D.O.C.G. fremstilles ved hjælp af traditionelle metoder, hvor druerne høstes fra udvalgte parceller i Bussia-området. De gennemgår en lang gæring og efterfølgende lagring på egetræsfade, hvilket giver vinen dens karakteristiske dybde og kompleksitet.
 
-Hele processen er præget af omhyggelig håndtering for at sikre, at hver flaske indeholder ![](/images/italien-vin-300x225.jpg) af Roero-regionens terroir. Efter vinificeringen lagrer vinen typisk i 24 til 30 måneder i fine fad, hvilket tilføjer subtile nuancer af vanilje og krydderi. Denne omhyggelige tilgang kombineret med Alberts erfaring fra sin tid på vingårde i Australien og Sydafrika sikrer, at vinen opnår en høj kvalitet og unikke smagsnuancer, der begejstrer vinelskere.
+Hele processen er præget af omhyggelig håndtering for at sikre, at hver flaske indeholder ![Italien vin – En aften med vine fra Piemonte](/images/italien-vin-300x225.jpg) af Roero-regionens terroir. Efter vinificeringen lagrer vinen typisk i 24 til 30 måneder i fine fad, hvilket tilføjer subtile nuancer af vanilje og krydderi. Denne omhyggelige tilgang kombineret med Alberts erfaring fra sin tid på vingårde i Australien og Sydafrika sikrer, at vinen opnår en høj kvalitet og unikke smagsnuancer, der begejstrer vinelskere.
 
 ## En aften med vine fra Piemonte
 

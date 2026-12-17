@@ -16,7 +16,7 @@ Hej der, vin- og madentusiaster! I dag tager vi på en boblende rejse til Tours-
 
 Tours-sur-Marne er kendt som en af de skjulte perler i Champagne-regionen. Men hvilke kendte champagnehuse henter deres druer herfra? Lad os se, om vi kan afsløre nogle perler.
 
-![](/images/vignobles-tours-sur-marne-1024x640.webp)
+![Vignobles tours sur marne – Tours-sur-Marne: Hvor Champagnebobler og Sjov Forenes](/images/vignobles-tours-sur-marne-1024x640.webp)
 
 #### *Champagnehusene og Drueudvalget*
 

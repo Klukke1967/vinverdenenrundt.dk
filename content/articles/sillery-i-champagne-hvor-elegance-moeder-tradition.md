@@ -16,7 +16,7 @@ Kære vinelskere! I dag tager jeg jer med til den charmerende by Sillery i hjert
 
 Sillery er kendt for sin utrolige elegance og raffinement, hvilket afspejler sig i de vine, der produceres her. Denne lille by ligger på Montagne de Reims, og dens vinmarker er fyldt med Pinot Noir-druer, der giver vinen en karakteristisk dybde og kompleksitet. Sillery-champagnen er kendt for sin fine balance mellem frugtighed og [mineralitet](https://vinverdenenrundt.dk/forventninger-til-aarets-hoest-i-champagne/ "Forventninger til årets høst i Champagne").
 
-![](/images/sillery-jpg.webp)
+![Sillery – Sillery i Champagne: Hvor Elegance Møder Tradition](/images/sillery-jpg.webp)
 
 #### Stille Vin fra Sillery?
 

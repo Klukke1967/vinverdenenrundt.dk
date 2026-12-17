@@ -14,7 +14,7 @@ excerpt: "I dag er det International Cabernet Day International Cabernet Day er 
 
 International Cabernet Day er en dag, der hylder en af verdens mest elskede og ædle druesorter – Cabernet Sauvignon som en stor del af vinens historie. Lad os dykke ned i historien om denne bemærkelsesværdige drue og dens nære slægtning, Cabernet Franc, og fejre deres betagende smag på denne specielle dag.
 
-![](/images/bordeaux.webp)
+![Bordeaux – International Cabernet Day](/images/bordeaux.webp)
 
 #### **Historien om Cabernet Sauvignon:**
 

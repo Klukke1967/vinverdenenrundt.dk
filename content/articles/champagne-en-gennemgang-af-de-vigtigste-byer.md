@@ -14,7 +14,7 @@ excerpt: "Champagne, en gennemgang af de vigtigste byer. De kommende uger, vil v
 
 De kommende uger, vil vi se på de vigtigste byer i [champagne](https://vinverdenenrundt.dk/forventninger-til-aarets-hoest-i-champagne/), valget er faldet på de af AOC udpegede Grand Cru byer.
 
-![](/images/ambonnay.jpeg)
+![Ambonnay – CHAMPAGNE, EN GENNEMGANG AF DE VIGTIGSTE BYER.](/images/ambonnay.jpeg)
 
 *Ambonnay, en perle i Champagne-regionen, er kendt som en af de mest prestigefyldte Grand Cru byer i verden. Dette lille hjørne af Champagne er hjemsted for nogle af de mest betagende vine og champagnehuse, der kombinerer tradition og innovation. Lad os dykke ned i historien om Ambonnay, udforske de bedste druer fra området og opdage de top ti champagnehuse, der kalder dette sted deres hjem.*
 

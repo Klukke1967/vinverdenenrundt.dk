@@ -12,7 +12,7 @@ excerpt: "Willamette Valley: Opdag Vin fra Oregon Velkommen til Willamette Valle
 
 ## **Willamette Valley: Opdag Vin fra Oregon**
 
-![](/images/willamette-valley.png)
+![Willamette valley – Willamette Valley: Opdag Vin fra  Oregon](/images/willamette-valley.png)
 
 Velkommen til Willamette Valley, et af de mest bemærkelsesværdige vinområder i USA.
 

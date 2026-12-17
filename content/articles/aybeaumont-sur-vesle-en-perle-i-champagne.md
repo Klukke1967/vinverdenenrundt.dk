@@ -10,7 +10,7 @@ featured_image: null
 excerpt: "AyBeaumont-sur-Vesle: En Perle i Champagne Når man nævner champagne, er det første, der kommer i tankerne, ofte boblerne og den forførende smag. Men bag denne ikoniske drik gemmer sig dybe rødder og en historie fyldt med kultur, tradition og lidenskab. Én sådan skjult skat i champagneverdenen er AyBeaumont-sur-Vesle, en by med et navn, der kan […]"
 ---
 
-![](/images/ay-jeep.jpg)
+![Ay jeep – AyBeaumont-sur-Vesle: En Perle i Champagne](/images/ay-jeep.jpg)
 
 #### **AyBeaumont-sur-Vesle: En Perle i Champagne**
 
@@ -40,7 +40,7 @@ Hvis du nogensinde får chancen, bør du besøge AyBeaumont-sur-Vesle for at opl
 
 Byen er hjemsted for nogle af de mest prestigefyldte champagnehuse i verden, der åbner deres døre for besøgende. Her kan du udforske vinmarkerne, besøge de gamle vinkældre og naturligvis nyde et glas eller to af den forfriskende Ay-champagne.
 
-![](/images/ay-champagne-1024x425.webp)
+![Ay champagne – AyBeaumont-sur-Vesle: En Perle i Champagne](/images/ay-champagne-1024x425.webp)
 
 #### AyBeaumont-sur-Vesle, er kendt for deres ekstraordinære champagner:
 

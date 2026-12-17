@@ -12,7 +12,7 @@ excerpt: "Rheingau Rejseeventyr i Vin, Rudesheim Hej vin-entusiaster og vagabond
 
 # Rheingau Rejseeventyr i Vin,
 
-![](/images/rudesheim-1024x576.webp) 
+![Rudesheim – Rheingau Rejseeventyret med fokus på Vin](/images/rudesheim-1024x576.webp) 
 
 Rudesheim
 

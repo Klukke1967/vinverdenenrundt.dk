@@ -20,13 +20,13 @@ Men mine venner, hvad ville disse udsøgte retter være uden den perfekte vin, d
 
 #### **Barolo: Den Italienske Konge af Vin**
 
-![](/images/barolo.jpg)
+![Barolo – Vin fra  Italien til Efterårets Simreretter og Svampede Delikatesser.](/images/barolo.jpg)
 
 Lad mig præsentere jer for [Barolo](https://vinverdenenrundt.dk/velkommen-til-barolo-by-hvor-vin-og-gastronomi-moedes/ "Velkommen til Barolo By – Hvor Vin og Gastronomi Mødes!") – en vin så dyb som min kærlighed til Italien! Denne mørke, kraftige rødvin fra Piemonte er som skabt til efterårets smagsoplevelser. Barolo’s intensitet og kompleksitet smyger sig omkring de svampede retter og løfter dem til nye højder. Forestil dig at nippe til et glas af denne vin, mens du nyder en dampende tallerken svampet risotto. Ah, la dolce vita!
 
 #### **Chianti Classico: Toscanas Hjerte**
 
-[![](/images/chianti.png)](https://www.facebook.com/vinobleholbaek/?locale=da_DK)
+[![Chianti – Vin fra  Italien til Efterårets Simreretter og Svampede Delikatesser.](/images/chianti.png)](https://www.facebook.com/vinobleholbaek/?locale=da_DK)
 
 Køb lækker Chianti hos din lokale vinhandler, han kan også råde om maden der passer til. <https://www.facebook.com/vinobleholbaek/?locale=da_DK>
 
@@ -34,13 +34,13 @@ Hvad siger I til en tur til det smukke Toscana? Chianti Classico er vinen, der r
 
 #### **Amarone della Valpolicella: Intens Elegance**
 
-![](/images/amarone.jpg)
+![Amarone – Vin fra  Italien til Efterårets Simreretter og Svampede Delikatesser.](/images/amarone.jpg)
 
 Hvis du ønsker at tilføje et strejf af luksus til dine efterårsretter, er Amarone della Valpolicella svaret. Dette norditalienske mesterværk er lavet af tørrede druer og giver en rig, intens vin med komplekse lag af smag. Forestil dig en skål fyldt med saftige, svampede kødboller badet i en rig tomat- og rødvinssovs – Amarone vil danse som en engel på din tunge.
 
 #### **Brunello di Montalcino: Ren Raffinement**
 
-![](/images/brunello.jpg)
+![Brunello – Vin fra  Italien til Efterårets Simreretter og Svampede Delikatesser.](/images/brunello.jpg)
 
 Vi kan ikke tale om italienske vine uden at nævne Brunello di Montalcino. Denne rødvin, der er lavet af Sangiovese-druen, er som en elegant vals på smagsløgene. Med sin harmoniske kombination af frugtighed, krydderi og tanniner, vil Brunello være den perfekte dansepartner til svampede og simrende efterårsretter.
 

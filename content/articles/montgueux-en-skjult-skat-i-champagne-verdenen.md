@@ -12,7 +12,7 @@ excerpt: "Montgueux: En Skjult Skat i Champagne verdenen I ondags var vi så hel
 
 ## **Montgueux: En Skjult Skat i Champagne verdenen**
 
-![](/images/benoit-velut-1024x683.webp)
+![Benoit velut – Montgueux: En Skjult Skat i Champagne verdenen](/images/benoit-velut-1024x683.webp)
 
 Benoit Velut i marken.
 
