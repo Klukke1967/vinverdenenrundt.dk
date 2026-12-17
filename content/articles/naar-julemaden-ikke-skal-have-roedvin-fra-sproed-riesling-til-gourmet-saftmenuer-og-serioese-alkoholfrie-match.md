@@ -44,9 +44,9 @@ Her er de to saftkategorier, der løfter julemaden til nye højder:
 
 Det største kvantespring i de seneste år er sket inden for fermenterede, alkoholfrie drikke. Her er der ikke tale om 'afalkoholiseret vin' (hvor man har kogt eller vakuumdestilleret alkoholen ud og ødelagt vinens sjæl), men om drikkevarer skabt fra bunden til gastronomi:
 
-* **Muri (København):** Grundlagt af folk med rødder i Nomas smagslaboratorium. Deres cuvéer – f.eks. *The Sound* eller *Passing By* – er baseret på fermenterede stikkelsbær, kvæde, solbærblade, ristet eg og røget te. De leverer præcis den kompleksitet, mundfylde og faste struktur, man savner, når alkoholen er væk.
-* **Arensbak:** Udviklet af danske sommelierer på en base af fermenteret grøn te (kombucha-metoden), eg og nøje udvalgte urter. Den har en dyb, vinøs tørhed og faste tanniner, der gør den skræddersyet til tunge kødretter.
-* **Copenhagen Sparkling Tea (fx RØD eller BLÅ):** Te-baserede bobler, hvor sort og hvid te kombineres med blomsternoter og en ren, tør syre. Perfekt som en forfriskende velkomst eller som en perlende renser mellem retterne.
+* **[Muri (København)](https://muri-drinks.com/):** Grundlagt af folk med rødder i Nomas smagslaboratorium. Deres cuvéer – f.eks. *The Sound* eller *Passing By* – er baseret på fermenterede stikkelsbær, kvæde, solbærblade, ristet eg og røget te. De leverer præcis den kompleksitet, mundfylde og faste struktur, man savner, når alkoholen er væk.
+* **[Arensbak](https://www.arensbak.com/):** Udviklet af danske sommelierer på en base af fermenteret grøn te (kombucha-metoden), eg og nøje udvalgte urter. Den har en dyb, vinøs tørhed og faste tanniner, der gør den skræddersyet til tunge kødretter.
+* **[Copenhagen Sparkling Tea](https://sparklingtea.co/) (fx RØD eller BLÅ):** Te-baserede bobler, hvor sort og hvid te kombineres med blomsternoter og en ren, tør syre. Perfekt som en forfriskende velkomst eller som en perlende renser mellem retterne.
 
 ## Gastronomi & Servering: Respekter det alkoholfrie valg
 
