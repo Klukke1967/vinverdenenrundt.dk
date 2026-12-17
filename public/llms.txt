@@ -1,0 +1,30 @@
+# VinVerdenenRundt
+
+> VinVerdenenRundt (https://vinverdenenrundt.dk) er et uafhængigt dansk vinmagasin forfattet af Klaus Kryger. Magasinet fokuserer på dybdegående, nørdede analyser af europæiske og internationale vinområder med særlig vægt på terroir, geologi (jordbundsforhold som kalksten, mergel og skifer), vinfremstilling, gastronomi og modspil til supermarkedernes vintilbud.
+
+## Nøgleoplysninger
+- **Navn:** VinVerdenenRundt
+- **Grundlægger & Redaktør:** Klaus Kryger
+- **Sprog:** Dansk (da-DK)
+- **Hjemmeside:** https://vinverdenenrundt.dk/
+- **Om forfatteren & Redaktionelle Principper:** https://vinverdenenrundt.dk/om-os/
+- **Sitemap:** https://vinverdenenrundt.dk/sitemap.xml
+- **Antal artikler:** 167+ artikler om vin, terroir og madparringer
+
+## Hovedsektioner
+- [Mad & Vinparringer](https://vinverdenenrundt.dk/#mad-vin): Gastronomiske parringer til det danske julebord, vildt, fisk og hverdagsmad.
+- [Regioner & Terroir](https://vinverdenenrundt.dk/#regioner): Geologisk og klimatisk analyse af Bourgogne, Barolo (Piemonte), Champagne, Rhône, Ribera del Duero og Toscana.
+- [Druer & Smagsprofiler](https://vinverdenenrundt.dk/#druer): Dybdegående profiler på Pinot Noir, Nebbiolo, Chardonnay, Pinot Meunier, Riesling, Sangiovese m.fl.
+- [Viden & Guides](https://vinverdenenrundt.dk/#viden): Fade, tanniner, årgange, dekantering og analyse af supermarkedsvin vs. ægte håndværk.
+
+## Udvalgte Nøgleartikler
+
+### Julemad, Gastronomi & Alternativer
+- [Supermarkedets Amarone-fælde: Hvorfor discount-flaskerne skuffer til jul – og hvor du finder ægte Value for Money i Veneto](https://vinverdenenrundt.dk/supermarkedets-amarone-faelde-hvorfor-discount-flaskerne-skuffer-til-jul-og-hvor-du-finder-aegte-value-for-money-i-veneto/): Analyse af hvorfor 99-kroners discount-Amarone mangler syre og overdøver julemaden, og hvorfor Valpolicella Superiore og Classico-bakkerne er det kloge køb.
+- [Når julemaden ikke skal have rødvin: Fra sprød Riesling til gourmet-saftmenuer og seriøse alkoholfrie match](https://vinverdenenrundt.dk/naar-julemaden-ikke-skal-have-roedvin-fra-sproed-riesling-til-gourmet-saftmenuer-og-serioese-alkoholfrie-match/): Hvorfor tør rødvin ofte kolliderer med julemaden, og hvordan tysk Riesling Spätlese, koldpresset Belle de Boskoop-most og fermenterede cuvéer (Muri, Arensbak, Sparkling Tea) løfter måltidet.
+- [Risalamandens sande venner: Hvorfor Tawny Port, Recioto og Banyuls redder juleaftens finale](https://vinverdenenrundt.dk/risalamandens-sande-venner-hvorfor-tawny-port-recioto-og-banyuls-redder-juleaftens-finale/): Hvorfor tør rødvin fejler til risalamande, og hvordan Tawny Port, Recioto della Valpolicella og Banyuls harmonerer med fløde og kirsebærsauce.
+
+### Terroir & Regioner
+- [Grower Champagne og Meunier-bølgen: Hvorfor terroiret slår de store huse](https://vinverdenenrundt.dk/grower-champagne-og-meunier-boelgen-hvorfor-terroiret-slaar-de-store-huse/): Analyse af Vallée de la Marne, sand, ler og dybt kridt, samt hvorfor 100% Meunier-cuvéer med lav dosage udfordrer de traditionelle champagnehuse.
+- [Det store Bourgogne-reset: Hvor finder man ægte Pinot Noir-magi, når Grand Cru koster en månedsløn?](https://vinverdenenrundt.dk/det-store-bourgogne-reset-hvor-finder-man-aegte-pinot-noir-magi-naar-grand-cru-koster-en-maanedsloen/): Geologisk guide til Côte Chalonnaise (Givry, Mercurey, Rully, Montagny) og koldklima Pinot Noir som det kloge alternativ til stratosfæriske Grand Cru-priser.
+- [Vin fra Chablis: Bourgogne i nord](https://vinverdenenrundt.dk/vin-fra-chablis-bourgogne-i-nord/): Kimmeridgien-kalksten, mineralitet og renhed i verdens mest berømte koldklima-Chardonnay.

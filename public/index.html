@@ -4,17 +4,64 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>VinVerdenenRundt — Magasinet om vin, terroir og gastronomi</title>
-    <meta name="description" content="VinVerdenenRundt er et dansk vinmagasin om vinregioner, druer, terroir, årgange, mad og vin samt inspirerende vinoplevelser.">
+    <meta name="description" content="VinVerdenenRundt er et uafhængigt dansk vinmagasin af Klaus Kryger om vinregioner, druer, terroir, årgange og gastronomiske mad- og vinparringer.">
     <link rel="canonical" href="https://vinverdenenrundt.dk/">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://vinverdenenrundt.dk/">
+    <meta property="og:title" content="VinVerdenenRundt — Magasinet om vin, terroir og gastronomi">
+    <meta property="og:description" content="VinVerdenenRundt er et uafhængigt dansk vinmagasin af Klaus Kryger om vinregioner, druer, terroir, årgange og gastronomiske mad- og vinparringer.">
+    <meta property="og:image" content="https://vinverdenenrundt.dk/images/supermarkedets-amarone-faelde-veneto-value.jpg">
+    <meta property="og:site_name" content="VinVerdenenRundt">
+    <meta property="og:locale" content="da_DK">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://vinverdenenrundt.dk/">
+    <meta name="twitter:title" content="VinVerdenenRundt — Magasinet om vin, terroir og gastronomi">
+    <meta name="twitter:description" content="VinVerdenenRundt er et uafhængigt dansk vinmagasin af Klaus Kryger om vinregioner, druer, terroir, årgange og gastronomiske mad- og vinparringer.">
+    <meta name="twitter:image" content="https://vinverdenenrundt.dk/images/supermarkedets-amarone-faelde-veneto-value.jpg">
+
+    <!-- Structured Data (Schema.org Graph) -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "VinVerdenenRundt",
-      "url": "https://vinverdenenrundt.dk/",
-      "description": "Dansk vinmagasin om vin, terroir og gastronomi",
-      "inLanguage": "da-DK",
-      "publisher": {"@id": "https://vinverdenenrundt.dk/#organization"}
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://vinverdenenrundt.dk/#website",
+          "url": "https://vinverdenenrundt.dk/",
+          "name": "VinVerdenenRundt",
+          "description": "Dansk vinmagasin om vin, terroir og gastronomi",
+          "inLanguage": "da-DK",
+          "publisher": {"@id": "https://vinverdenenrundt.dk/#organization"},
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://vinverdenenrundt.dk/?s={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://vinverdenenrundt.dk/#organization",
+          "name": "VinVerdenenRundt",
+          "url": "https://vinverdenenrundt.dk/",
+          "logo": "https://vinverdenenrundt.dk/images/supermarkedets-amarone-faelde-veneto-value.jpg",
+          "founder": {"@id": "https://vinverdenenrundt.dk/#author"},
+          "sameAs": [
+            "https://vinverdenenrundt.dk/om-os/"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://vinverdenenrundt.dk/#author",
+          "name": "Klaus Kryger",
+          "url": "https://vinverdenenrundt.dk/om-os/",
+          "jobTitle": "Vinskribent & Grundlægger",
+          "description": "Passioneret vinskribent og forfatter på VinVerdenenRundt med fokus på terroir, vinrejser og gastronomi."
+        }
+      ]
     }
     </script>
     <!-- Cache control & PWA -->
