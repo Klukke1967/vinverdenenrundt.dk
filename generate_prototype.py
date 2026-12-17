@@ -999,7 +999,7 @@ html_template = f"""<!DOCTYPE html>
 
     <div class="topbar">
         <div style="flex:1"></div>
-        <div>Dansk vinmagasin & terroir-guide • 158 artikler om vinens verden</div>
+        <div>Dansk vinmagasin & terroir-guide • {len(articles)} artikler om vinens verden</div>
         <div style="flex:1; text-align:right">
             <button onclick="location.reload(true)" style="background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.25); color:#fff; padding:3px 10px; border-radius:4px; font-size:0.75rem; cursor:pointer;" title="Tving genindlæsning">🔄 Opdater</button>
         </div>
@@ -1032,7 +1032,7 @@ html_template = f"""<!DOCTYPE html>
         <section class="search-section">
             <div class="search-header">
                 <h2 class="search-title">Udforsk Vinsamlingen</h2>
-                <div class="article-count-badge" id="articleCountBadge">Viser 158 artikler</div>
+                <div class="article-count-badge" id="articleCountBadge">Viser {len(articles)} artikler</div>
             </div>
 
             <div class="search-input-wrap">
@@ -1133,7 +1133,7 @@ html_template = f"""<!DOCTYPE html>
         </div>
         <div class="footer-bottom">
             <div>© 2026 VinVerdenenRundt.dk • Udviklet med kærlighed til god vin</div>
-            <div>158 artikler bevaret & optimeret</div>
+            <div>{len(articles)} artikler bevaret & optimeret</div>
         </div>
     </footer>
 
@@ -1153,7 +1153,7 @@ html_template = f"""<!DOCTYPE html>
                 title: 'Seneste Vinartikler',
                 subtitle: 'Dybdegående artikler om vinens store og små hemmeligheder',
                 filters: [
-                    {{ label: 'Alle (158)', type: 'all' }},
+                    {{ label: 'Alle ({len(articles)})', type: 'all' }},
                     {{ label: 'Rødvin', type: 'cat', val: 'Rødvin' }},
                     {{ label: 'Hvidvin', type: 'cat', val: 'Hvidvin' }},
                     {{ label: 'Champagne / Bobler', type: 'tag', val: 'Champagne' }},
