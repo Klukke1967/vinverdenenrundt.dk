@@ -24,6 +24,11 @@ try:
 except ImportError:
     generate_wine_image = None
 
+try:
+    from telegram_notify import send_wine_dude_notification
+except ImportError:
+    send_wine_dude_notification = None
+
 def slugify(text):
     text = text.lower()
     text = text.replace("æ", "ae").replace("ø", "oe").replace("å", "aa")
@@ -32,7 +37,7 @@ def slugify(text):
     text = re.sub(r"[\s_-]+", "-", text).strip("-")
     return text
 
-def add_article(title, category, tags, excerpt, markdown_body, image_rel=None, image_prompt=None, auto_push=True):
+def add_article(title, category, tags, excerpt, markdown_body, image_rel=None, image_prompt=None, auto_push=True, canva_url=None, insta_caption=None, insta_hashtags=None):
     slug = slugify(title)
     now_iso = datetime.now().strftime("%Y-%m-%dT%H:%M:%S")
 
@@ -102,12 +107,23 @@ def add_article(title, category, tags, excerpt, markdown_body, image_rel=None, i
     print("🔨 Sitet er genopbygget")
     
     # 4. Git commit & push hvis ønsket
+    article_url = f"https://vinverdenenrundt.dk/{slug}/"
     if auto_push:
         subprocess.run(["git", "add", "."], cwd=BASE_DIR, check=True)
         subprocess.run(["git", "commit", "-m", f"feat(article): add '{title}'"], cwd=BASE_DIR, check=True)
         subprocess.run(["git", "push", "origin", "main"], cwd=BASE_DIR, check=True)
         print(f"🚀 Pushede til GitHub! Ny artikel vil være live om 20 sekunder på:")
-        print(f"   https://klukke1967.github.io/vinverdenenrundt.dk/{slug}/")
+        print(f"   {article_url}")
+    
+    # 5. Telegram notifikation til Wine Dude (Instagram teaser & Canva link)
+    if send_wine_dude_notification and (canva_url or insta_caption or auto_push):
+        send_wine_dude_notification(
+            title=title,
+            article_url=article_url,
+            canva_url=canva_url,
+            caption=insta_caption,
+            hashtags=insta_hashtags
+        )
     
     return slug
 
