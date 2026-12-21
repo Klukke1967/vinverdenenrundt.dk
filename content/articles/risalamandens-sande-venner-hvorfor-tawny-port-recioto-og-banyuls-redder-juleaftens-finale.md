@@ -61,3 +61,5 @@ Har du derimod en kirsebærsauce, der er meget dominerende og mørk i frugten, e
 En stor sidegevinst ved Tawny Port er holdbarheden: Hvor en åbnet flaske rødvin skal drikkes inden for et døgn eller to, kan en god Tawny Port uden problemer stå i køleskabet i **2-3 måneder efter åbning**, uden at den mister pusten. Du kan altså roligt nyde et glas til julefrokosterne og i mellemdagene.
 
 Gør dig selv og dine gæster den tjeneste at ofre en ordentlig dessertvin til juleaftens afslutning. Det er prikken over i'et på en god juleaften.
+
+*Skal du have styr på hele aftenens vinmenu fra start til slut? Se vores store guide: [De tre vinmenuer til juleaften: Discount, det gode bord og prestige side om side](/de-tre-vinmenuer-til-juleaften-discount-det-gode-bord-og-prestige-side-om-side/).*
