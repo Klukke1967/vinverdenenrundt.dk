@@ -119,21 +119,6 @@
     "excerpt": "Grower Champagne og 100% Meunier ændrer spillet for mousserende vin. Oplev hvorfor Vallée de la Marne og lav dosage slår de store champagnehuse til nytår."
   },
   {
-    "title": "Vin til julemad: hvad skal du servere til and, flæskesteg og risalamande?",
-    "slug": "vin-til-julemad-hvad-skal-du-servere-til-and-flaeskesteg-og-risalamande",
-    "date": "2026-11-27T11:08:25",
-    "category": "Mad & Vin",
-    "tags": [
-      "julemad",
-      "vin til and",
-      "vin til flæskesteg",
-      "risalamande",
-      "mad-og-vin"
-    ],
-    "image": "/images/italien-vin.jpg",
-    "excerpt": "Find den rigtige vin til dansk julemad. Få konkrete valg til and, flæskesteg, rødkål, risalamande og julefrokost – fra Chianti til Riesling."
-  },
-  {
     "title": "De skæve julematch: Sød Riesling, Lambrusco og andre alternativer",
     "slug": "de-skaeve-julematch-soed-riesling-lambrusco-og-andre-alternativer",
     "date": "2026-11-26T19:24:58",
@@ -1296,21 +1281,20 @@
   },
   {
     "id": 1987,
-    "title": "Cairanne: En charmerende vinby i Rhône-dalen",
+    "title": "Cairanne: Hvorfor Sydrhônes nye Cru-stjerne slår sine naboer på friskhed",
     "slug": "cairanne-en-charmerende-vinby-i-rhone-dalen",
     "date": "2024-03-22T09:19:06",
     "category": "Rødvin",
     "tags": [
-      "cotes du rhone",
+      "cairanne",
+      "rhone",
+      "sydrhone",
       "grenache",
-      "Mourvèdre",
-      "rødvin",
-      "syrah",
-      "vin historier",
-      "vin passion"
+      "cru",
+      "terroir"
     ],
     "image": "/images/Cairanne-jpeg.webp",
-    "excerpt": "Cairanne: En charmerende vinby i Rhône-dalen Cairanne, en malerisk landsby beliggende i hjertet af Rhône-dalen, har en lang og fascinerende historie som vinby. Bevis for vinproduktion i området strækker sig helt tilbage til romertiden, og middelalderen bragte yderligere vækst til vinindustrien med etableringen af klostre og pavepaladser. I 1937 blev Cairanne officielt anerkendt som en […]"
+    "excerpt": "Cairanne rykkede i 2016 op som fuldgyldig Cru i Rhône. Opdag hvorfor kalkstensplateauet og gamle Grenache-stokke leverer elegance og drikkeglæde."
   },
   {
     "id": 1980,
@@ -1360,20 +1344,20 @@
   },
   {
     "id": 1970,
-    "title": "Udforsk vin fra Det Sydlige Rhône: En Rejse gennem Solskin og Smag 🌞🍇",
+    "title": "Udforsk det sydlige Rhône: En komplet guide til terroir, druer og de 16 Cru-landsbyer",
     "slug": "udforsk-vin-fra-det-sydlige-rhone-en-rejse-gennem-solskin-og-smag",
     "date": "2024-03-05T16:54:00",
     "category": "Rødvin",
     "tags": [
-      "cotes du rhone",
       "rhone",
-      "rødvin",
-      "syd rhone",
-      "vin historier",
-      "vin passion"
+      "sydrhone",
+      "grenache",
+      "chateauneuf du pape",
+      "cotes du rhone",
+      "terroir"
     ],
-    "image": "/images/gigondas.webp",
-    "excerpt": "Udforsk vin fra Det Sydlige Rhône: En Rejse gennem Solskin og Smag 🌞🍇 Velkommen til det sydlige Rhône, et fortryllende vinland, der strækker sig syd for Côtes du Rhône og byder på en eksklusiv blanding af solbeskinnede vinmarker, historiske byer og uovertruffen smag. I dette blogindlæg vil vi tage dig med på en virtuel rejse […]"
+    "image": "/images/laudun.jpg",
+    "excerpt": "Fra Châteauneuf-du-Pape til Gigondas og de 16 Côtes du Rhône Villages. Lær hvorfor mistralvinden, rullesten og Grenache gør Sydrhône til et gastronomisk mekka."
   },
   {
     "id": 1967,
@@ -1474,20 +1458,20 @@
   },
   {
     "id": 1946,
-    "title": "Condrieu Vin: Historie, Jordbundsforhold og Top 5 Dygtige Producenter at Udforske",
+    "title": "Condrieu: Nordrhônes gyldne hvidvinsjuvel, granitterrasser og Viognier-druens frelse",
     "slug": "condrieu-vin-historie-jordbundsforhold-og-top-5-dygtige-producenter-at-udforske",
     "date": "2024-02-04T16:18:11",
     "category": "Hvidvin",
     "tags": [
-      "cotes du rhone",
+      "condrieu",
       "nordrhone",
-      "vin",
-      "vin er godt",
-      "vin historier",
-      "viognier"
+      "viognier",
+      "hvidvin",
+      "terroir",
+      "guigal"
     ],
     "image": "/images/condrieu-jpg.webp",
-    "excerpt": "VIN fra Condrieu: Historie, Jordbundsforhold og Top 5 Dygtige Producenter at Udforske I hjertet af Nord-Rhône, hvor vin markerne kysser det smukke landskab, finder vi Condrieu – et område, der udstråler elegance og karakter gennem sine enestående vine. Efter at have udforsket Côte-Rôtie og Château Grillet er turen nu kommet til Condrieu. Lad os dykke […]"
+    "excerpt": "Oplev Condrieu i Nordrhône. Lær hvordan stejle granitterrasser reddede Viognier-druen fra udryddelse og skabte verdens mest aromatiske luksushvidvin."
   },
   {
     "id": 1942,
@@ -1584,19 +1568,20 @@
   },
   {
     "id": 1922,
-    "title": "“McLaren Vale vin Magi: En Dybdegående Guide til Topvine og Historien Bag Australiens Vinparadis 🍇🌏”",
+    "title": "McLaren Vale: Guide til topvine, historiske vinstokke og Australiens vinparadis",
     "slug": "mclaren-vale-vin-magi-en-dybdegaaende-guide-til-topvine-og-historien-bag-australiens-vinparadis",
     "date": "2024-01-07T14:03:28",
     "category": "Rødvin",
     "tags": [
+      "australien",
+      "mclaren vale",
       "shiraz",
-      "syrah",
-      "vin er godt",
-      "vin historier",
-      "vin på budget"
+      "grenache",
+      "rødvin",
+      "terroir"
     ],
-    "image": "/images/mclaren-jpeg.webp",
-    "excerpt": "McLaren Vale vin Magi: En Dybdegående Guide til Topvine og Historien Bag Australiens Vinparadis 🍇🌏” Hej vinelskere og rejsende! 🍇✈️ Sidste uge tog vi en tur ind i vinens budgetverden, nu er det tid til at udforske nogle velkendte områder, hvor du kan opsnuse skøn vin uden at sprænge budgettet. Glæd dig til de kommende […]"
+    "image": "/images/australien-vin.jpg",
+    "excerpt": "Dyk ned i McLaren Vale i South Australia. Oplev hvorfor over 100 år gamle vinstokke, havbriser og geologisk mangfoldighed skaber Australiens mest balancerede vine."
   },
   {
     "id": 1918,
@@ -1803,35 +1788,20 @@
   },
   {
     "id": 1862,
-    "title": "Amarone: En Rejse i vin gennem Tiden.",
+    "title": "Amarone: Historien om det glemte fad i Negrar og Appassimento-metoden",
     "slug": "amarone-en-rejse-i-vin-gennem-tiden",
     "date": "2023-11-26T18:08:33",
     "category": "Rødvin",
     "tags": [
       "amarone",
-      "Corvina",
-      "julevin",
-      "Rondinella",
-      "vin historier",
-      "vin passion"
+      "veneto",
+      "corvina",
+      "appassimento",
+      "recioto",
+      "valpolicella"
     ],
     "image": "/images/amarone-jpeg.webp",
-    "excerpt": "Amarone: En Rejse i vin gennem Tiden. For os er Amarone ikke er det oplagte valg til julebordet, vi syntes tit smagen er for voldsom og overdøver julens mad. Men der er mange der sværger til denne vin på juleborde, og vinen har helt sikkert sin egen magi som for os gør den til en […]"
-  },
-  {
-    "id": 1859,
-    "title": "🍷 Alternativer vin til jule middagen: de Skjulte Julevine fra syd 🍇",
-    "slug": "alternativer-vin-til-jule-middagen-de-skjulte-julevine-fra-syd",
-    "date": "2023-11-23T16:28:00",
-    "category": "Rødvin",
-    "tags": [
-      "jule mad",
-      "julens vin",
-      "Nero d'Avola",
-      "primitivo"
-    ],
-    "image": "/images/feudo-maccari-jpg.webp",
-    "excerpt": "🍷 Alternativ vin til jule middagen : de Skjulte Julevine fra syd 🍇 🎄 Juleaften nærmer sig, og i stedet for at holde fast i dit sædvanlige valg af vin til jule maden, forslår vi at du prøver noget nyt og spændende i år? Lad os tage dig med på en sensorisk rejse til Syditalien […]"
+    "excerpt": "Historien om hvordan Amarone della Valpolicella blev født ved et uheld i 1936 fra et glemt fad sød Recioto. Lær alt om appassimento, terroir og servering."
   },
   {
     "id": 1855,
@@ -1868,17 +1838,20 @@
   },
   {
     "id": 1849,
-    "title": "Zinfandel: En Episk vin Rejse Gennem Tid og Terroir",
+    "title": "Zinfandel: DNA-mysteriet, Californiens 'Old Vines' og forbindelsen til Primitivo",
     "slug": "zinfandel-en-episk-vin-rejse-gennem-tid-og-terroir",
     "date": "2023-11-13T16:37:00",
     "category": "Rødvin",
     "tags": [
-      "vin historier",
-      "vin passion",
-      "Zinfandel"
+      "zinfandel",
+      "californien",
+      "primitivo",
+      "terroir",
+      "rødvin",
+      "lodi"
     ],
     "image": "/images/zin.jpg",
-    "excerpt": "Zinfandel: En Episk vin Rejse, Gennem Tid og Terroir Hej vin entusiaster! Med International Zinfandel Dag lige rundt om hjørnet, er det tid til at dykke endnu dybere ned i historien om denne fascinerende drue, der har rejst fra Kroatien til Italien og videre til USA. Historien bag Zinfandel: En Verdensturné fra Kroatien til USA […]"
+    "excerpt": "Historien om Zinfandels utrolige rejse: Fra kroatiske Tribidrag til italiensk Primitivo og Californiens legendariske Old Vines. Lær at kende de bedste flasker."
   },
   {
     "id": 1845,
@@ -2637,19 +2610,20 @@
   },
   {
     "id": 1626,
-    "title": "det franske grand cru system, forklaret.",
+    "title": "Det franske Grand Cru-system forklaret: Fra Bourgogne og Bordeaux til Champagne og Alsace",
     "slug": "det-franske-grand-cru-system-forklaret",
     "date": "2023-08-21T21:49:25",
-    "category": "Mousserende vin",
+    "category": "Viden om vin",
     "tags": [
+      "grand cru",
       "aoc",
-      "Champagne",
-      "chardonnay",
-      "Pinot Meunier",
-      "pinot noir"
+      "bourgogne",
+      "bordeaux",
+      "champagne",
+      "klassifikation"
     ],
-    "image": null,
-    "excerpt": "Det franske Grand Cru system, forklaret. Grand Cru-reglerne i Champagne omhandler de højeste kvalitetsvinmarker i Champagne-regionen i Frankrig. Her er et kort resume af disse regler: Grand Cru-reglerne sikrer, at Champagne-produktionen fra disse områder opretholder en høj standard og er kendt for sin overlegne kvalitet og smag."
+    "image": "/images/AOC_winemag.png",
+    "excerpt": "Hvad betyder Grand Cru egentlig på en fransk vinflaske? Forstå de afgørende forskelle mellem Bourgogne, Bordeaux 1855, Champagne og Alsace én gang for alle."
   },
   {
     "id": 1616,
@@ -2669,21 +2643,20 @@
   },
   {
     "id": 1611,
-    "title": "Dagen i dag er årets pinot noir dag",
+    "title": "Pinot Noir: Den lunefulde drue, dens terroir-krav og regionale forskelle",
     "slug": "dagen-i-dag-er-aarets-pinot-noir-dag",
     "date": "2023-08-18T19:12:37",
-    "category": "Vin",
+    "category": "Druer & Typer",
     "tags": [
-      "Bourgogne",
-      "californien",
-      "Champagne",
-      "druens dag",
-      "oregon",
       "pinot noir",
-      "sydafrika"
+      "bourgogne",
+      "californien",
+      "oregon",
+      "druer",
+      "terroir"
     ],
-    "image": null,
-    "excerpt": "I dag er det den årlige Pinot noir dag Pinot Noir-druen har en fascinerende historie. Den menes at have rødder i Bourgogne-regionen i Frankrig, hvor den har været dyrket i århundreder. Druen er kendt for sin sarte og komplekse smag, men den er også berygtet for at være en udfordrende drue at dyrke på grund […]"
+    "image": "/images/green-red-vineyard-rows-sunset-moldova-glowing-orange-sun-1024x768.jpg",
+    "excerpt": "En dybdegående guide til Pinot Noir: Hvorfor kaldes den 'hjerteknuseren'? Forstå de store forskelle mellem Bourgogne, Californien, Oregon og New Zealand."
   },
   {
     "id": 1575,

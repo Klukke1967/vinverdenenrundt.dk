@@ -1,31 +1,64 @@
 ---
-title: "Amarone: En Rejse i vin gennem Tiden."
+title: "Amarone: Historien om det glemte fad i Negrar og Appassimento-metoden"
 slug: "amarone-en-rejse-i-vin-gennem-tiden"
 date: "2023-11-26T18:08:33"
-modified: "2023-11-26T18:08:35"
+modified: "2026-12-21T18:00:00"
 category: "Rødvin"
 categories: ["Rødvin"]
-tags: ["amarone", "Corvina", "julevin", "Rondinella", "vin historier", "vin passion"]
+tags: ["amarone", "veneto", "corvina", "appassimento", "recioto", "valpolicella"]
 featured_image: "/images/amarone-jpeg.webp"
-excerpt: "Amarone: En Rejse i vin gennem Tiden. For os er Amarone ikke er det oplagte valg til julebordet, vi syntes tit smagen er for voldsom og overdøver julens mad. Men der er mange der sværger til denne vin på juleborde, og vinen har helt sikkert sin egen magi som for os gør den til en […]"
+excerpt: "Historien om hvordan Amarone della Valpolicella blev født ved et uheld i 1936 fra et glemt fad sød Recioto. Lær alt om appassimento, terroir og servering."
 ---
 
-# Amarone: En Rejse i vin gennem Tiden.
+Amarone della Valpolicella er en af Italiens mest ikoniske, beundrede og til tider misforståede vine. Mange kender den som en tæt, kraftfuld bulderbasse med tårnhøj alkohol og intense tørrede frugtnoter. 
 
-For os er [Amarone](https://vinverdenenrundt.dk/vindulgence-italiano-efteraarets-simreretter-og-svampede-delikatesser-i-perfekt-harmoni/ "Vin fra  Italien til Efterårets Simreretter og Svampede Delikatesser.") ikke er det oplagte valg til julebordet, vi syntes tit smagen er for voldsom og overdøver julens mad. Men der er mange der sværger til denne vin på juleborde, og vinen har helt sikkert sin egen [magi](https://www.facebook.com/vinobleholbaek/?locale=da_DK) som for os gør den til en lækker hyggevin.
+Men hvad de færreste ved er, at **Amarone slet ikke var tiltænkt at eksistere.** 
 
-Lad os tage på en [rejse](https://vinverdenenrundt.dk/vin-oplevelser-i-veneto-amarone-ripasso-og-mere/ "Vin oplevelser i Veneto: Amarone, Ripasso og mere") gennem historien og smagsoplevelserne af Amarone, fra romertidens fascination med søde vine til dagens komplekse og tørre karakter.
+Den moderne tørre Amarone blev bogstaveligt talt født ved en forglemmelse i en kælder i 1936. Før den tid var kongen af Veneto en sød dessertvin ved navn *Recioto*. 
 
-#### Historien bag Amarone:
+Dette er historien om, hvordan en glemt tønde skabte en af vinverdenens største klassikere, hvordan den tidskrævende *Appassimento*-metode fungerer, og hvorfor du skal passe på med at falde i [supermarkedets billige Amarone-fælde](/supermarkedets-amarone-faelde-hvorfor-discount-flaskerne-skuffer-til-jul-og-hvor-du-finder-aegte-value-for-money-i-veneto/).
 
-I romertiden nød man rige og søde smagsoplevelser, og dette skabte fascinationen for vine som Recioto. Denne fascination blev grundlaget for [Amarones](https://www.supervin.dk/klassikere/amarone?gad_source=1&gclid=CjwKCAiA9ourBhAVEiwA3L5RFhNAezyAw3KIS33ocMx5qCNq44nmH442sePK5bDCbFWpR7CWICZPXhoC-SgQAvD_BwE&gclsrc=aw.ds) udvikling, der i dag står som en unik vin type med dybe rødder i fortiden.
+---
 
-Amarone adskiller sig fra Recioto med sin tørre karakter, men dens oprindelse i sødmen afspejler en rigdom af smagsnuancer.
+## Historien: Romerne, Recioto og uheldet i Negrar i 1936
 
-For nopgle betragtes den som en vin til eftertanke, hvor man kan udforske Amarones kompleksitet af tørrede frugter, krydderier og subtile chokoladenoter.
+I romertiden var de tørre, tanninrige vine sjældne. Romerne elskede rige, tyktflydende og søde vine, og i bakkerne nord for Verona skabte man *Acinatico* – forfaderen til nutidens Recioto della Valpolicella. Druerne blev tørret efter høst for at koncentrere sukkeret, og gæringen blev stoppet i tide, så vinen forblev sød.
 
-Mens Amarone kan være en fornøjelse som ledsager til kraftige retter eller modne oste, finder andre glæde i at betragte den som en stille stund med refleksion, vi hører til i den sidste kategori.
+Men i foråret **1936** i kælderen hos kooperativet *Cantina Sociale di Negrar* skete uheldet:
+Kældermesteren Adelino Lucchese opdagede en tønde Recioto, som var blevet overset og glemt bagerst i kælderen. Gærcellerne var ikke gået i dvale som planlagt; de havde spist rub og stub af det naturlige sukker og omdannet det til alkohol. 
 
-Amarone tilbyder en vinverden fyldt med [historie](https://vinverdenenrundt.dk/champagne-og-bamser/ "Champagne og bamser") og dybde, egnet til både fest og stille stunder.
+Da kældermesteren og direktøren Gaetano Dall’Ora frygtsomt smagte på den formodede ødelagte vin, udbrød Dall’Ora i begejstring: 
+> *"Dette er ikke bare en bitter vin (amaro) – det er en Amarone! (en stor bitter vin)"*
 
-Så selvom Amarone ikke altid er det oplagte valg til traditionelle fester, har den en plads som en lækker hyggevin. Den inviterer til at skabe særlige øjeblikke af nydelse og refleksion, hvor smagen af fortiden møder nutidens kompleksitet. Skål for hyggevinen! 🍷
+Vinen var knastør, intens, fyldt med noter af tørrede kirsebær, kaffe, tobak og en behagelig, mandelagtig bitterhed i finishen. Navnet **Amarone** var født, og en ny æra begyndte.
+
+---
+
+## Vinfremstillingen: Den kostbare Appassimento-metode
+
+Det, der gør ægte Amarone unik (og kostbar), er den traditionelle tørringsproces:
+
+1. **Høsten:** Kun de sundeste, løseste drueklaser håndplukkes i september/oktober. De primære druer er **Corvina** (giver syre og kirsebærfrugt), **Corvinone** (tilfører krop og krydderi) og **Rondinella** (farve og robusthed).
+2. **Tørringen (Appassimento):** Druerne lægges i flade kasser af træ eller plast i specielle tørrerum (*fruttai*). Her tørrer de i **100–120 dage** frem til januar eller februar. Under tørringen fordamper 30–40 % af vandet i druerne, mens sukker, syre, polyfenoler og aromaer koncentreres til et ekstremt niveau.
+3. **Den langsomme vintergæring:** I februar presses de indtørrede druer. Fordi mosten er så sukkerholdig og kældrene kolde, kan gæringen tage op mod 30–50 dage.
+4. **Fadlagring:** DOCG-reglerne kræver minimum 2 års lagring på træfade (4 år for *Riserva*). Traditionelle producenter bruger store slavonske egetræsfade (*botti*), som ikke overdøver frugten med vanilje, mens moderne producenter eksperimenterer med mindre franske barriques.
+
+---
+
+## Smagsprofil: Storhed kontra den syntetiske sukkerfælde
+
+En klassisk, vellavet Amarone fra de historiske bakker (*Valpolicella Classico*) smager ikke som en sukkersød marmeladebombe:
+* **Farve:** Dyb granatrød med modne mahogni-reflekser.
+* **Aroma:** Tørrede figner, Amarena-kirsebær, svesker, mørk chokolade, tørrede roser, tobak, kanel og læder.
+* **Gane:** Fyldig, varm og cremet, men båret af Corvina-druens markante, naturlige frugtsyre. Finishen er tør med en karakteristisk, let bitter tone af ristede mandler.
+
+*Advarsel:* Pas på billig industri-Amarone fra supermarkederne til 99–129 kr. De fremstilles ofte af umodne druer fra fladlandet, hvor man stopper gæringen kunstigt for at efterlade 12–15 gram restsukker for at skjule den manglende kvalitet. Resultatet er en klistret, ubalanceret vin, der giver tung mave og hovedpine.
+
+---
+
+## Gastronomi & Servering
+
+Amarone er en vin med 15–16,5 % alkohol, og den skal matches med omhu:
+* **Perfekt match:** Braiserede oksekæber i Amarone-sky, vildsvineragout, langtidsstegt lammekølle eller modne, salte oste som 36 måneders Parmigiano-Reggiano eller moden Gorgonzola piccante.
+* **En vin til eftertanke (*Vino da Meditazione*):** Italienerne drikker ofte en stor Amarone for sig selv efter måltidet foran pejsen med en god bog.
+* **Servering:** Serveres ved **16–18 grader** – aldrig varmere. Træk gerne proppen 2 timer før servering, så de mange lag af tørret frugt og krydderier kan ilte.

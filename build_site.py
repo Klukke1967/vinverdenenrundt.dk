@@ -662,6 +662,8 @@ print("\n🗺️  Genererer sitemap.xml og robots.txt...")
 
 # Preserve inbound links after cleaning legacy emoji-based slugs and old WordPress archives.
 LEGACY_REDIRECTS = {
+    "vin-til-julemad-hvad-skal-du-servere-til-and-flaeskesteg-og-risalamande": "de-tre-vinmenuer-til-juleaften-discount-det-gode-bord-og-prestige-side-om-side",
+    "alternativer-vin-til-jule-middagen-de-skjulte-julevine-fra-syd": "de-skaeve-julematch-soed-riesling-lambrusco-og-andre-alternativer",
     "udforsk-vin-fra-det-sydlige-rhone-en-rejse-gennem-solskin-og-smag-%f0%9f%8c%9e%f0%9f%8d%87": "udforsk-vin-fra-det-sydlige-rhone-en-rejse-gennem-solskin-og-smag",
     "mclaren-vale-vin-magi-en-dybdegaaende-guide-til-topvine-og-historien-bag-australiens-vinparadis-%f0%9f%8d%87%f0%9f%8c%8f": "mclaren-vale-vin-magi-en-dybdegaaende-guide-til-topvine-og-historien-bag-australiens-vinparadis",
     "%f0%9f%8d%b7-alternativer-vin-til-jule-middagen-de-skjulte-julevine-fra-syd-%f0%9f%8d%87": "alternativer-vin-til-jule-middagen-de-skjulte-julevine-fra-syd",

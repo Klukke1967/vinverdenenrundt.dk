@@ -1,31 +1,68 @@
 ---
-title: "Condrieu Vin: Historie, Jordbundsforhold og Top 5 Dygtige Producenter at Udforske"
+title: "Condrieu: Nordrhônes gyldne hvidvinsjuvel, granitterrasser og Viognier-druens frelse"
 slug: "condrieu-vin-historie-jordbundsforhold-og-top-5-dygtige-producenter-at-udforske"
 date: "2024-02-04T16:18:11"
-modified: "2024-02-04T16:18:13"
+modified: "2026-12-21T18:00:00"
 category: "Hvidvin"
 categories: ["Hvidvin"]
-tags: ["cotes du rhone", "nordrhone", "vin", "vin er godt", "vin historier", "viognier"]
+tags: ["condrieu", "nordrhone", "viognier", "hvidvin", "terroir", "guigal"]
 featured_image: "/images/condrieu-jpg.webp"
-excerpt: "VIN fra Condrieu: Historie, Jordbundsforhold og Top 5 Dygtige Producenter at Udforske I hjertet af Nord-Rhône, hvor vin markerne kysser det smukke landskab, finder vi Condrieu – et område, der udstråler elegance og karakter gennem sine enestående vine. Efter at have udforsket Côte-Rôtie og Château Grillet er turen nu kommet til Condrieu. Lad os dykke […]"
+excerpt: "Oplev Condrieu i Nordrhône. Lær hvordan stejle granitterrasser reddede Viognier-druen fra udryddelse og skabte verdens mest aromatiske luksushvidvin."
 ---
 
-# VIN fra Condrieu: Historie, Jordbundsforhold og Top 5 Dygtige Producenter at Udforske
+Højt hævet over Rhône-flodens krumning, lige syd for de legendariske rødvinsmarker i Côte-Rôtie, klynger en række svimlende stejle terrasser sig til bjergsiden. Dette er **Condrieu** – en af verdens mest fascinerende, sjældne og ekstreme hvidvinsappellationer.
 
-I hjertet af [Nord-Rhône](https://vinverdenenrundt.dk/skraanende-elegance-opdag-historien-og-unik-viognier-vin-fra-chateau-grillet-rhone-dalens-skat/ "Skrånende Elegance: Opdag Historien og Unik Viognier vin fra Château-Grillet, Rhône-dalens Skat"), hvor vin markerne kysser det smukke landskab, finder vi Condrieu – et område, der udstråler elegance og karakter gennem sine enestående vine. Efter at have udforsket Côte-Rôtie og [Château Grillet](https://vinverdenenrundt.dk/skraanende-elegance-opdag-historien-og-unik-viognier-vin-fra-chateau-grillet-rhone-dalens-skat/ "Skrånende Elegance: Opdag Historien og Unik Viognier vin fra Château-Grillet, Rhône-dalens Skat") er turen nu kommet til Condrieu. Lad os dykke ned i historien, jordbundsforholdene og de fantastiske vine fra denne betagende appellation. Så tag med på en rejse gennem Condrieu’s vinmarker, hvor Viognier-druen regerer suverænt, og smagsoplevelserne er som et kunstværk i et vinglas.
+Hvor næsten alle andre store hvide vine i verden er bygget på Chardonnay, Riesling eller Sauvignon Blanc med høj, sprød syre, vælger Condrieu en fuldstændig modsat vej: Her regerer **100 % Viognier**, som leverer en overdådig, cremet og parfumeret nektar fyldt med hvide ferskner, abrikoser og violer.
 
-**Historien om Condrieu:** Condrieu, beliggende i det nordlige Rhône-dal, har en lang historie med vinproduktion, der går tilbage til romertiden. Området har overlevet forskellige udfordringer gennem årene, og i dag er det anerkendt som en af de fineste appellationer i Nord-Rhône.
+Men i midten af det 20. århundrede var Condrieu ved at forsvinde fra verdenskortet for altid.
 
-**Jordbundsforhold:** Condrieu står ud med sin karakteristiske [granitjord](https://vinverdenenrundt.dk/opdag-cote-rotie-en-rejse-gennem-elegance-og-kraft-i-rhones-vin-landskab/ "Opdag Côte-Rôtie: En Rejse gennem Elegance og Kraft i Rhônes Vin landskab"), der tilfører vinen kompleksitet og mineralitet. Denne unikke jordbund, kombineret med det gunstige klima, skaber optimale betingelser for dyrkning af druer med en bemærkelsesværdig smagsprofil.
+---
 
-**Den specielle drue:** Området er mest kendt for at dyrke Viognier-druen, der trives i det varme klima og giver fyldige hvide vine. Viognier bidrager med blomsteragtige aromaer og en delikat frugtsmag, hvilket gør det til en unik og uundværlig drue i Condrieu-vinene.
+## Historien: Fra romernes terrasser til Viogniers næsten-død
 
-**Top 5 dygtige producenter:**
+Vindyrkning i Condrieu går tilbage til romerne, der huggede smalle terrasser direkte ud i den hårde klippe for at plante vinstokke. Navnet Condrieu stammer fra det provencalske *Coin de Ruisseau* (hjørnet ved bækken).
 
-1. [Guigal](https://www.domaine-guigal.com/)
-2. [André Perret](http://www.domaineperret.com/)
-3. [Georges Vernay](https://www.domaine-georges-vernay.fr/)
-4. [Yves Cuilleron](https://cuilleron.com/)
-5. [François Villard](http://www.domainevillard.com/)
+I 1960'erne var appellationen dog ramt af en dyb krise:
+* Det nådesløse terræn – hvor skråningerne er så stejle, at intet maskineri kan køre, og alt arbejde skal udføres med håndkraft – fik generationer af bønder til at flygte til de lune fabriksjob i Lyon.
+* I **1965 var der kun sølle 8 hektar vinmarker tilbage i hele Condrieu**. Viognier-druen var på randen af global udryddelse!
 
-**Afslutning:** Condrieu og dets omkringliggende områder repræsenterer essensen af nordlig Rhône-vinproduktion. Med deres unikke jordbundsforhold og fokus på Viognier-druen skaber producenterne her nogle af verdens mest eftertragtede vine. Så næste gang du åbner en flaske fra Condrieu, kan du nyde ikke kun vinen, men også historien og passionen, der går ind i hvert eneste glas. Skål!
+Redningen kom fra pionerer som **Georges Vernay**, der stædigt nægtede at opgive sine stejle parceller. Gennem kompromisløs kvalitet beviste han over for verden, at granitterrasserne i Condrieu frembragte en hvidvin, der ikke kunne genskabes noget andet sted på kloden. I dag er appellationen genopstået i fuld glans og dækker omkring 200 hektar.
+
+---
+
+## Terroir: Chaillées og den nedbrudte biotit-granit
+
+Condrieus terroir er brutalt og unikt:
+
+1. **Les Chaillées (De smalle terrasser):** Vinmarkerne ligger på mikroskopiske terrasser, som holdes oppe af ældgamle tørmure af kampesten (*chaillées*). Hvis en mur styrter sammen efter et kraftigt uvejr, må vinbonden bære sten og jord op ad bjerget på ryggen.
+2. **Arzelle (Den nedbrudte granitjord):** Jordbunden består af en særlig, bleg granit rig på glimmer og biotit, lokalt kaldet *arzelle*. Denne stenede, karrige jord tvinger rødderne dybt ned i klipperne og tilfører vinen en intens salt mineralitet og røget flint, som forhindrer Viognier-druen i at blive vammel.
+3. **Mikroklima:** Skråningerne vender mod syd og sydøst i en hesteskoformet dal, beskyttet mod de koldeste nordenvinde, hvilket giver maksimal solindstråling.
+
+---
+
+## Druen Viognier: Den vilde balancekunst
+
+Viognier er en af vinverdenens sværeste druer at mestre:
+* Den har et mikroskopisk høstvindue på blot 48–72 timer. Høstes den en dag for tidligt, smager den grønt og bittert uden aroma; høstes den to dage for sent, forsvinder den sparsomme syre, og alkoholen eksploderer op over 15 %.
+* **Smagsprofil:** I glasset har Condrieu en gylden stråfarve. Næsen er en eksplosion af friske abrikoser, hvide ferskner, appelsinblomst, kaprifolie, litchi og knust hvid peber. I munden er vinen olieret, fed og viskøs med en forførende blødhed, der afsluttes af en forfriskende bitterhed af grapefrugtskal og mineralsk salt.
+
+---
+
+## Top 5 Benchmark-producenter i Condrieu
+
+Hvis du vil opleve Condrieu, når det er allerstørst:
+
+1. **Domaine Georges Vernay:** Legenden, der reddede appellationen. Deres top-cuvée *Coteau de Vernon* (fra over 80 år gamle vinstokke) regnes som en af Frankrigs største hvidvine nogensinde.
+2. **E. Guigal:** Husets berømte enkeltmarks-Condrieu *La Doriane* gæres på 100 % nye egetræsfade og fremstår som en overdådig, ristet luksusvin.
+3. **Domaine Yves Cuilleron:** Mesteren af renhed og præcision. Prøv *Les Chaillets* for et rent udtryk af de gamle terrasser.
+4. **Domaine André Perret:** Kendt for cuvéen *Chery*, der har en enestående kalket syre og blomstrende elegance.
+5. **François Villard:** Tidligere kok, der laver Condrieu med exceptionel gastronomisk struktur og nerve (f.eks. *Le Grand Vallon*).
+
+---
+
+## Gastronomi & Servering
+
+Glem alt om at servere Condrieu til lette sommersalater – vinen har fedme og alkohol som en rødvin:
+* **Det ultimative match:** Smørstegt pighvar med hummersauce, grillede jomfruhummere, kammuslinger med safrancreme eller asiatiske retter med mild karry og ingefær.
+* **Den lokale osteklassiker:** Den lokale franske gedeost fra nabolandsbyen, **Rigotte de Condrieu**.
+* **Servering:** Serveres ved **10–12 grader** (aldrig iskold fra køleskabet, da det dræber de fantastiske blomsteraromaer). De fleste Condrieu-vine skal drikkes unge (inden for 3–5 år), mens de sprudler af frisk frugt.
