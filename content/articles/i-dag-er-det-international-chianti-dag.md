@@ -24,6 +24,6 @@ Den primære druesort, der anvendes i Chianti-vinproduktion, er [Sangiovese](htt
 
 Chianti-regionen er klassificeret i flere niveauer, hvor den mest kendte er Chianti Classico. Dette område ligger mellem Firenze og Siena og er kendt for sine høje kvalitetsstandarder. Chianti-betegnelsen rangerer også fra Chianti DOC, som er den bredere betegnelse, til Chianti Riserva, der er en højere klassifikation og kræver længere lagringstid. Chianti Superiore er også en klassifikation, der sikrer mere strenge produktionsstandarder.
 
-Udover Chianti-regionen er Sangiovese-druen udbredt i flere andre områder i Italien. For eksempel anvendes den i produktionen af vine som [Brunello](_wp_link_placeholder) di Montalcino og Vino Nobile di Montepulciano. Disse vine er også kendt for deres enestående kvalitet og evnen til at udvikle komplekse smagsprofiler over tid.
+Udover Chianti-regionen er Sangiovese-druen udbredt i flere andre områder i Italien. For eksempel anvendes den i produktionen af vine som [Brunello di Montalcino](/brunello-di-montalcino-2020/) og Vino Nobile di Montepulciano. Disse vine er også kendt for deres enestående kvalitet og evnen til at udvikle komplekse smagsprofiler over tid.
 
 Så i dag, på international Chianti dag, kan du fejre denne fantastiske vin og dens unikke historie. Uanset om du nyder et glas Chianti ved middagsbordet eller opdager nye Sangiovese-vine, er der ingen tvivl om, at denne drue og dens oprindelse vil fortsætte med at berige din vinoplevelse.

@@ -660,24 +660,63 @@ for idx, art in enumerate(articles, start=1):
 
 print("\n🗺️  Genererer sitemap.xml og robots.txt...")
 
-# Preserve inbound links after cleaning legacy emoji-based slugs.
+# Preserve inbound links after cleaning legacy emoji-based slugs and old WordPress archives.
 LEGACY_REDIRECTS = {
     "udforsk-vin-fra-det-sydlige-rhone-en-rejse-gennem-solskin-og-smag-%f0%9f%8c%9e%f0%9f%8d%87": "udforsk-vin-fra-det-sydlige-rhone-en-rejse-gennem-solskin-og-smag",
     "mclaren-vale-vin-magi-en-dybdegaaende-guide-til-topvine-og-historien-bag-australiens-vinparadis-%f0%9f%8d%87%f0%9f%8c%8f": "mclaren-vale-vin-magi-en-dybdegaaende-guide-til-topvine-og-historien-bag-australiens-vinparadis",
     "%f0%9f%8d%b7-alternativer-vin-til-jule-middagen-de-skjulte-julevine-fra-syd-%f0%9f%8d%87": "alternativer-vin-til-jule-middagen-de-skjulte-julevine-fra-syd",
+    "category/roedvin": "#roedvin",
+    "category/hvidvin": "#hvidvin",
+    "category/rosevin": "#rosevin",
+    "category/mousserende-vin": "#mousserende",
+    "category/uncategorized": "",
+    "tag/bordeaux": "#bordeaux",
+    "tag/ambonnay": "",
+    "tag/libanon": "",
+    "tag/libanon/feed": "",
+    "tag/vin-er-godt/page/2": "",
+    "tag/france-wine-roaix-france": "",
+    "comments/feed": "",
 }
 for old_slug, new_slug in LEGACY_REDIRECTS.items():
     alias_dir = os.path.join(PUBLIC_DIR, unquote(old_slug))
     os.makedirs(alias_dir, exist_ok=True)
+    if new_slug.startswith("#"):
+        target_path = f"/{new_slug}"
+        canonical_url = f"{DOMAIN}/{new_slug}"
+    elif new_slug:
+        target_path = f"/{new_slug}/"
+        canonical_url = f"{DOMAIN}/{new_slug}/"
+    else:
+        target_path = "/"
+        canonical_url = f"{DOMAIN}/"
+
     redirect_html = f'''<!doctype html>
 <html lang="da"><head>
 <meta charset="utf-8">
-<meta http-equiv="refresh" content="0;url=/{new_slug}/">
-<link rel="canonical" href="{DOMAIN}/{new_slug}/">
+<meta http-equiv="refresh" content="0;url={target_path}">
+<link rel="canonical" href="{canonical_url}">
 <title>Side flyttet — VinVerdenenRundt</title>
-</head><body><p>Siden er flyttet. <a href="/{new_slug}/">Gå til artiklen</a>.</p></body></html>'''
+</head><body><p>Siden er flyttet. <a href="{target_path}">Gå til siden</a>.</p></body></html>'''
     with open(os.path.join(alias_dir, "index.html"), "w", encoding="utf-8") as f:
         f.write(redirect_html)
+
+# Create /feed/ redirects for all articles to capture legacy WordPress feed requests
+for art in articles:
+    art_slug = art.get("slug")
+    if not art_slug:
+        continue
+    feed_dir = os.path.join(PUBLIC_DIR, art_slug, "feed")
+    os.makedirs(feed_dir, exist_ok=True)
+    feed_redirect_html = f'''<!doctype html>
+<html lang="da"><head>
+<meta charset="utf-8">
+<meta http-equiv="refresh" content="0;url=/{art_slug}/">
+<link rel="canonical" href="{DOMAIN}/{art_slug}/">
+<title>Feed flyttet — VinVerdenenRundt</title>
+</head><body><p>Feedet er flyttet. <a href="/{art_slug}/">Gå til artiklen</a>.</p></body></html>'''
+    with open(os.path.join(feed_dir, "index.html"), "w", encoding="utf-8") as f:
+        f.write(feed_redirect_html)
 
 # Generate sitemap.xml
 sitemap_xml = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -696,28 +735,41 @@ with open(sitemap_path, "w", encoding="utf-8") as f:
     f.write("\n".join(sitemap_xml))
 
 # Generate robots.txt
+wp_disallows = """Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/
+Disallow: */feed/
+Disallow: /comments/"""
+
 robots_txt = f"""# Robots.txt for VinVerdenenRundt.dk
 User-agent: *
 Allow: /
+{wp_disallows}
 
 # Explicit AI Search Crawlers (GEO / Generative Engine Optimization)
 User-agent: Googlebot
 Allow: /
+{wp_disallows}
 
 User-agent: GPTBot
 Allow: /
+{wp_disallows}
 
 User-agent: PerplexityBot
 Allow: /
+{wp_disallows}
 
 User-agent: ClaudeBot
 Allow: /
+{wp_disallows}
 
 User-agent: Applebot
 Allow: /
+{wp_disallows}
 
 User-agent: bingbot
 Allow: /
+{wp_disallows}
 
 Sitemap: {DOMAIN}/sitemap.xml
 """

@@ -1,24 +1,59 @@
 # Robots.txt for VinVerdenenRundt.dk
 User-agent: *
 Allow: /
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/
+Disallow: */feed/
+Disallow: /comments/
 
 # Explicit AI Search Crawlers (GEO / Generative Engine Optimization)
 User-agent: Googlebot
 Allow: /
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/
+Disallow: */feed/
+Disallow: /comments/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/
+Disallow: */feed/
+Disallow: /comments/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/
+Disallow: */feed/
+Disallow: /comments/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/
+Disallow: */feed/
+Disallow: /comments/
 
 User-agent: Applebot
 Allow: /
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/
+Disallow: */feed/
+Disallow: /comments/
 
 User-agent: bingbot
 Allow: /
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+Disallow: /wp-content/
+Disallow: */feed/
+Disallow: /comments/
 
 Sitemap: https://vinverdenenrundt.dk/sitemap.xml
