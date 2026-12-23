@@ -18,8 +18,12 @@ Hvis du rejste 2.000 år tilbage i tiden til Romerrigets storhedsdage, ville du 
 
 Dette er den utrolige historie om, hvordan romernes foretrukne luksusvin overlevede imperiets fald, blev til middelalderens **Recioto**, og hvordan et forglemt egetræsfad i foråret 1936 ved et rent tilfælde skabte en af verdens mest berømte tørre kultvine.
 
-![Fra romersk kejservin til moderne kultvin: Historien om Acinatico, Recioto og Amaronens fødsel](/images/fra-romersk-kejservin-til-moderne-kultvin-recioto-amarone.jpg)
-*2.000 års appassimento-tradition i Valpolicella: Fra romernes tørrede Acinatico-druer på bambusmåtter til klasens solbeskinnede 'ører' (recie) og det glemte fad i Negrar i 1936, der ved et uheld skabte Amarone.*
+<div style="margin: 2rem 0;">
+  <video controls autoplay loop muted playsinline style="width: 100%; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.2);" poster="/images/fra-romersk-kejservin-til-moderne-kultvin-recioto-amarone.jpg">
+    <source src="/images/valpolicella-historie-fra-acinatico-til-amarone.mp4" type="video/mp4">
+  </video>
+  <p style="font-size: 0.9rem; font-style: italic; color: #666; margin-top: 0.5rem; text-align: center;">2.000 års appassimento-tradition i Valpolicella: Fra romernes tørrede Acinatico-druer på bambusmåtter til klasens solbeskinnede 'ører' (recie) og det glemte fad i Negrar i 1936, der ved et uheld skabte Amarone.</p>
+</div>
 
 ## Acinatico: Romernes lilla nektar og Cassiodorus' hyldest
 
