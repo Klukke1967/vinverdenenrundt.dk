@@ -2,15 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vinverdenenrundt.dk/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vinverdenenrundt.dk/om-os/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://vinverdenenrundt.dk/kransekage-paradokset-hvorfor-din-toerre-brut-doer-kl-2400-og-hvad-du-skal-drikke-i-stedet/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vinverdenenrundt.dk/nytaarsbobler-uden-for-champagne-de-overlegne-alternativer-under-250-kr/</loc>
